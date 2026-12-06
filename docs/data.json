@@ -1,139 +1,139 @@
 {
  "assets": [
   {
-   "bps": 42.65016092818758,
-   "fee_share": 0.5903175017109399,
-   "fees": 4045692.3568275417,
-   "name": "USDT",
-   "near_bps": 0.0,
-   "swaps": 299853,
-   "to_near": 0.0,
-   "volume": 948576105.8767155,
-   "volume_share": 0.6517996720988618
-  },
-  {
-   "bps": 84.4331232330229,
-   "fee_share": 0.5677096570378821,
-   "fees": 3890751.3562083174,
+   "bps": 83.92386115736694,
+   "fee_share": 0.5930994596425364,
+   "fees": 4783628.38069221,
    "name": "BTC",
    "near_bps": 0.0,
-   "swaps": 75342,
+   "swaps": 86433,
    "to_near": 0.0,
-   "volume": 460808650.3528267,
-   "volume_share": 0.3166376691754114
+   "volume": 569996222.1378678,
+   "volume_share": 0.3551291711638692
   },
   {
-   "bps": 46.71668909473022,
-   "fee_share": 0.305738883705971,
-   "fees": 2095356.2471199026,
+   "bps": 45.159245987025635,
+   "fee_share": 0.5723010265734018,
+   "fees": 4615879.155691391,
+   "name": "USDT",
+   "near_bps": 0.0,
+   "swaps": 320337,
+   "to_near": 0.0,
+   "volume": 1022133796.7019079,
+   "volume_share": 0.6368279541921757
+  },
+  {
+   "bps": 51.03544731442201,
+   "fee_share": 0.3183523811209719,
+   "fees": 2567662.9115613597,
    "name": "USDC",
    "near_bps": 0.0,
-   "swaps": 236712,
+   "swaps": 244180,
    "to_near": 0.0,
-   "volume": 448524132.96477914,
-   "volume_share": 0.30819654952690234
+   "volume": 503113629.1884266,
+   "volume_share": 0.3134587900684652
   },
   {
-   "bps": 62.72623581429731,
-   "fee_share": 0.12692404430259188,
-   "fees": 869863.4793045304,
+   "bps": 64.80982493403498,
+   "fee_share": 0.12779081635305045,
+   "fees": 1030693.5303342103,
    "name": "ETH",
    "near_bps": 0.0,
-   "swaps": 135805,
+   "swaps": 143216,
    "to_near": 0.0,
-   "volume": 138676180.39121372,
-   "volume_share": 0.09528923229978913
+   "volume": 159033531.00911403,
+   "volume_share": 0.0990838954032044
   },
   {
-   "bps": 59.04671946046445,
-   "fee_share": 0.11390455682246027,
-   "fees": 780635.4946428584,
+   "bps": 63.137064104881205,
+   "fee_share": 0.11424625082650142,
+   "fees": 921450.1867371754,
    "name": "ZEC",
    "near_bps": 0.0,
-   "swaps": 25667,
+   "swaps": 26559,
    "to_near": 0.0,
-   "volume": 132206412.44354711,
-   "volume_share": 0.09084362946337012
+   "volume": 145944414.71122143,
+   "volume_share": 0.09092888166521199
   },
   {
-   "bps": 61.577631497060764,
-   "fee_share": 0.07436233764863004,
-   "fees": 509636.1537459667,
+   "bps": 64.29760360229895,
+   "fee_share": 0.07363295984782561,
+   "fees": 593884.7367939278,
    "name": "SOL",
    "near_bps": 0.0,
-   "swaps": 137813,
+   "swaps": 142537,
    "to_near": 0.0,
-   "volume": 82763195.23109503,
-   "volume_share": 0.05686947328661992
+   "volume": 92364987.73224786,
+   "volume_share": 0.057546875336974196
   },
   {
-   "bps": 90.69988975604682,
-   "fee_share": 0.05732885920557472,
-   "fees": 392898.61276585906,
+   "bps": 92.58720282811852,
+   "fee_share": 0.051935821818390245,
+   "fees": 418887.03013616323,
    "name": "XRP",
    "near_bps": 0.0,
-   "swaps": 37494,
+   "swaps": 39739,
    "to_near": 0.0,
-   "volume": 43318532.560803376,
-   "volume_share": 0.029765672088945865
+   "volume": 45242432.79212105,
+   "volume_share": 0.02818774411984931
   },
   {
-   "bps": 58.40196225656018,
-   "fee_share": 0.020280212604279618,
-   "fees": 138988.76602873913,
+   "bps": 56.58048344282643,
+   "fee_share": 0.020853646190183157,
+   "fees": 168194.54500329096,
    "name": "WBTC",
    "near_bps": 0.0,
-   "swaps": 1066,
+   "swaps": 1407,
    "to_near": 0.0,
-   "volume": 23798646.5965237,
-   "volume_share": 0.016352878753649415
+   "volume": 29726600.899981447,
+   "volume_share": 0.018520794926560263
   },
   {
-   "bps": 74.89221844407643,
-   "fee_share": 0.015448970672209841,
-   "fees": 105878.24753333739,
-   "name": "TRX",
-   "near_bps": 0.0,
-   "swaps": 51922,
-   "to_near": 0.0,
-   "volume": 14137416.374225697,
-   "volume_share": 0.009714311060501257
-  },
-  {
-   "bps": 40.517370817168086,
-   "fee_share": 0.015447022998624844,
-   "fees": 105864.89931290757,
+   "bps": 39.14205220340513,
+   "fee_share": 0.014561676049560494,
+   "fees": 117446.82226334613,
    "name": "DAI",
    "near_bps": 0.0,
-   "swaps": 3025,
+   "swaps": 3416,
    "to_near": 0.0,
-   "volume": 26128274.65795247,
-   "volume_share": 0.017953647313119044
+   "volume": 30005279.654991865,
+   "volume_share": 0.01869442231467985
   },
   {
-   "bps": 49.66106170123539,
-   "fee_share": 0.010591459751511597,
-   "fees": 72587.69668888999,
+   "bps": 72.62419702328847,
+   "fee_share": 0.013174588036058213,
+   "fees": 106259.29969856986,
+   "name": "TRX",
+   "near_bps": 0.0,
+   "swaps": 53068,
+   "to_near": 0.0,
+   "volume": 14631390.645805774,
+   "volume_share": 0.009115908897661085
+  },
+  {
+   "bps": 57.053788220745766,
+   "fee_share": 0.009771565134611644,
+   "fees": 78812.30633709107,
    "name": "wNEAR",
    "near_bps": 0.0,
-   "swaps": 21998,
+   "swaps": 21107,
    "to_near": 0.0,
-   "volume": 14616621.997649372,
-   "volume_share": 0.010043589930462669
+   "volume": 13813685.084706351,
+   "volume_share": 0.008606447454074384
   },
   {
-   "bps": 63.71703326577967,
-   "fee_share": 0.009940372117976078,
-   "fees": 68125.5212409572,
+   "bps": 65.6974117597403,
+   "fee_share": 0.008706383264744731,
+   "fees": 70221.10946369448,
    "name": "LTC",
    "near_bps": 0.0,
-   "swaps": 30361,
+   "swaps": 31672,
    "to_near": 0.0,
-   "volume": 10691885.316880437,
-   "volume_share": 0.007346766696405745
+   "volume": 10688565.589234723,
+   "volume_share": 0.006659379994482606
   }
  ],
- "built": "2026-12-04 04:45 UTC",
+ "built": "2026-12-06 12:24 UTC",
  "capture": {
   "front_end": 0.193,
   "partners": 0.104,
@@ -143,8 +143,8 @@
   "what": "NEAR's own revenue dashboard: its capture over the last 30 days, as shares of gross fees, by mechanism"
  },
  "chain": {
-  "block": 227462596,
-  "block_before": 222971822,
+  "block": 227812800,
+  "block_before": 223315251,
   "fee_pips": 1,
   "held": {
    "tokens_listed": 166,
@@ -152,51 +152,51 @@
    "top": [
     {
      "symbol": "wNEAR",
-     "usd": 55658321.24686978
+     "usd": 50964676.0459895
     },
     {
      "symbol": "USDC",
-     "usd": 36821763.88584593
+     "usd": 35578160.0633854
     },
     {
      "symbol": "ZEC",
-     "usd": 30218862.42982532
+     "usd": 28452730.585466444
     },
     {
      "symbol": "USDT",
-     "usd": 23048524.437697284
+     "usd": 25009472.708115596
     },
     {
      "symbol": "BTC",
-     "usd": 16583703.6434784
+     "usd": 19907344.94471866
     },
     {
      "symbol": "WBTC",
-     "usd": 8347848.26344452
+     "usd": 5809244.461722041
     },
     {
      "symbol": "ETH",
-     "usd": 6293937.693967638
+     "usd": 4821113.107744722
     },
     {
      "symbol": "QTC",
-     "usd": 3703358.845581155
+     "usd": 4446868.811386626
     }
    ],
-   "total": 205606447.30306667
+   "total": 197681742.99290252
   },
   "max_inflation": 0.025,
-  "moved": 548965.6889178408,
-  "moved_usd": 1835686.367172368,
+  "moved": 678920.690445293,
+  "moved_usd": 1978332.2217921892,
   "protocol_version": 88,
-  "supply": 1313442786.3324351,
-  "time": 1796359387,
+  "supply": 1313645339.3749406,
+  "time": 1796559767,
   "wallets": [
    {
     "account": "fefundsadmin.sputnik-dao.near",
-    "before": 1971114.5548142307,
+    "before": 1979038.3780108897,
     "label": "Front-end fees",
-    "now": 2105660.169194067
+    "now": 2146056.418074739
    },
    {
     "account": "1csfundsadmin.sputnik-dao.near",
@@ -206,9 +206,9 @@
    },
    {
     "account": "buybacks.multisignature.near",
-    "before": 2166291.5341141075,
+    "before": 2189454.468020093,
     "label": "Buybacks",
-    "now": 2580711.608652112
+    "now": 2701357.1184015367
    }
   ],
   "window_days": 30
@@ -1630,12 +1630,48 @@
     "state_growth": 70899441,
     "supply": 1313416325.7333772,
     "wallets": 4685017.970492371
+   },
+   {
+    "day": "2026-12-04",
+    "holdings": {
+     "BTC (near)": 21355803.34324155,
+     "USDC (eth)": 20518914.61803209,
+     "USDT (eth)": 9168709.584011791,
+     "WBTC (eth)": 10021996.4451815,
+     "ZEC (zec)": 30972509.7332582,
+     "wNEAR (near)": 55891141.85781454
+    },
+    "holdings_usd": 147929075.58153966,
+    "inflow": 38501.37013512384,
+    "issued": 76941.13760185242,
+    "state_bytes": 14636650705,
+    "state_growth": 61996805,
+    "supply": 1313493266.870979,
+    "wallets": 4723519.340627495
+   },
+   {
+    "day": "2026-12-05",
+    "holdings": {
+     "BTC (near)": 21909649.03525953,
+     "USDC (eth)": 20664803.972797453,
+     "USDT (eth)": 11006878.097559325,
+     "WBTC (eth)": 8299079.984451881,
+     "ZEC (zec)": 31840708.71796254,
+     "wNEAR (near)": 58945610.992580496
+    },
+    "holdings_usd": 152666730.80061123,
+    "inflow": 110211.15371013619,
+    "issued": 101689.84629440308,
+    "state_bytes": 14712182827,
+    "state_growth": 75532122,
+    "supply": 1313594956.7172735,
+    "wallets": 4833730.494337631
    }
   ],
-  "holdings_usd": 143772078.2631146,
-  "inflow_window": 491935.8813084876,
-  "issued_window": 2659851.266253948,
-  "state_growth_window": 1283465412,
+  "holdings_usd": 152666730.80061123,
+  "inflow_window": 575558.722147753,
+  "issued_window": 2660086.2891602516,
+  "state_growth_window": 1328333744,
   "tokens": [
    "wNEAR (near)",
    "USDC (eth)",
@@ -1758,7 +1794,7 @@
    ]
   },
   {
-   "detail": "The three wallets hold 548,966 NEAR more than 30 days earlier, about $1,835,686 at today's price, against $1,598,917 of official revenue. The gap includes price moves and anything the wallets paid out.",
+   "detail": "The three wallets hold 678,921 NEAR more than 30 days earlier, about $1,978,332 at today's price, against $1,845,410 of official revenue. The gap includes price moves and anything the wallets paid out.",
    "name": "The revenue wallets grew by about what the official revenue says"
   },
   {
@@ -1766,62 +1802,62 @@
    "name": "Two ways of reading the revenue wallets agree"
   },
   {
-   "detail": "It is a sum of volume per token, so a swap of Bitcoin for dollars is in it twice. Counting our partner swaps the same way (every swap that touches a token), we get 77% of the official BTC volume, 100% of the official XRP volume over 9 days. A one-sided official figure could not be matched this closely. So we compare partner swaps to the official total on the both-sides basis throughout.",
+   "detail": "It is a sum of volume per token, so a swap of Bitcoin for dollars is in it twice. Counting our partner swaps the same way (every swap that touches a token), we get 101% of the official XRP volume over 7 days. A one-sided official figure could not be matched this closely. So we compare partner swaps to the official total on the both-sides basis throughout.",
    "name": "The official volume counts both sides of every swap",
    "tokens": [
     {
-     "official": 564056000.0,
-     "partner": 231756731.04923895,
-     "share": 0.41087539366523707,
+     "official": 410619000.0,
+     "partner": 173184771.06715253,
+     "share": 0.42176511819266166,
      "stable": true,
      "symbol": "USDT"
     },
     {
-     "official": 239320000.0,
-     "partner": 108805145.59156972,
-     "share": 0.45464292826161506,
+     "official": 179360000.0,
+     "partner": 81989052.03531551,
+     "share": 0.4571200492602337,
      "stable": true,
      "symbol": "USDC"
     },
     {
-     "official": 125999000.0,
-     "partner": 96570509.23477243,
-     "share": 0.7664386958211766,
+     "official": 105190000.0,
+     "partner": 77519085.30859098,
+     "share": 0.7369434861544917,
      "stable": false,
      "symbol": "BTC"
     },
     {
-     "official": 84055000.0,
-     "partner": 41597533.963288285,
-     "share": 0.4948847060054522,
+     "official": 67756000.0,
+     "partner": 26794136.623990647,
+     "share": 0.39545038998746457,
      "stable": false,
      "symbol": "ZEC"
     },
     {
-     "official": 62340000.0,
-     "partner": 36471360.597667605,
-     "share": 0.5850394706074367,
+     "official": 55041000.0,
+     "partner": 30407833.568909306,
+     "share": 0.552457869023261,
      "stable": false,
      "symbol": "ETH"
     },
     {
-     "official": 27274000.0,
-     "partner": 20245667.239777546,
-     "share": 0.7423064911555894,
+     "official": 22585000.0,
+     "partner": 16324839.915274007,
+     "share": 0.7228177956729691,
      "stable": false,
      "symbol": "SOL"
     },
     {
-     "official": 20357000.0,
-     "partner": 6080897.459397116,
-     "share": 0.2987128486219539,
+     "official": 14144000.0,
+     "partner": 4062978.2691254164,
+     "share": 0.2872580789822834,
      "stable": false,
      "symbol": "wNEAR"
     },
     {
-     "official": 11392000.0,
-     "partner": 11410830.203177167,
-     "share": 1.001652932160917,
+     "official": 10082000.0,
+     "partner": 10185310.110559706,
+     "share": 1.010246985772635,
      "stable": false,
      "symbol": "XRP"
     }
@@ -1829,32 +1865,6 @@
   }
  ],
  "daily": [
-  {
-   "both_sides": 81649393.8670471,
-   "day": "2026-11-03",
-   "done": 20368,
-   "fees": 141230.94271376537,
-   "not_done": 607,
-   "not_done_share": 0.02893921334922527,
-   "official": 137911779.0,
-   "share": 0.592040755757687,
-   "swaps": 20975,
-   "to_near": 11859.493648567095,
-   "volume": 40824696.93352355
-  },
-  {
-   "both_sides": 96656886.26915984,
-   "day": "2026-11-04",
-   "done": 20380,
-   "fees": 234745.70018584855,
-   "not_done": 10488,
-   "not_done_share": 0.3397693404172606,
-   "official": 143981404.0,
-   "share": 0.6713150697513676,
-   "swaps": 30868,
-   "to_near": 9364.097794845256,
-   "volume": 48328443.13457992
-  },
   {
    "both_sides": 78687867.88133465,
    "day": "2026-11-05",
@@ -2218,6 +2228,32 @@
    "swaps": 22320,
    "to_near": 0.0,
    "volume": 50884368.90430534
+  },
+  {
+   "both_sides": 287962039.6469517,
+   "day": "2026-12-03",
+   "done": 39337,
+   "fees": 960658.0072869194,
+   "not_done": 661,
+   "not_done_share": 0.016525826291314567,
+   "official": 448177939.0,
+   "share": 0.6425172115554569,
+   "swaps": 39998,
+   "to_near": 2.1055459993353702,
+   "volume": 143981019.82347584
+  },
+  {
+   "both_sides": 189785582.202526,
+   "day": "2026-12-04",
+   "done": 34818,
+   "fees": 627375.2185714677,
+   "not_done": 1682,
+   "not_done_share": 0.046082191780821916,
+   "official": 301081776.0,
+   "share": 0.6303456314224943,
+   "swaps": 36500,
+   "to_near": 0.17787659011755003,
+   "volume": 94892791.101263
   }
  ],
  "dark": {
@@ -3576,7 +3612,7 @@
    "date": "4 and 5 Nov 2026",
    "link": null,
    "said": "We found no incident report. A burst of one error with completed swaps unchanged points to one sender retrying, not to users being failed. Daily totals cannot show which sender.",
-   "shows": "41,457 swaps are refunded with one error, INTENT_SUBMIT_FAILED, against 1 the day after. Completed swaps hold at 20,368 to 21,017 a day.",
+   "shows": "31,948 swaps are refunded with one error, INTENT_SUBMIT_FAILED, against 1 the day after. Completed swaps hold at 21,017 to 21,017 a day.",
    "source": null
   },
   {
@@ -3596,143 +3632,143 @@
  ],
  "front_ends": [
   {
-   "bps": 94.52031542420958,
-   "fee_share": 0.8068541682265872,
-   "fees": 5529708.55854307,
+   "bps": 96.70443413637891,
+   "fee_share": 0.8219645852193119,
+   "fees": 6629534.142804342,
    "name": "swapkit",
    "near_bps": 0.0,
-   "swaps": 296554,
+   "swaps": 322849,
    "to_near": 0.0,
-   "volume": 585028576.5261782,
-   "volume_share": 0.4019935058302917
+   "volume": 685546035.402569,
+   "volume_share": 0.4271210683363172
   },
   {
-   "bps": 7.756070849781584,
-   "fee_share": 0.032499407987464944,
-   "fees": 222732.01474668432,
+   "bps": 7.432651789366244,
+   "fee_share": 0.02744057517930345,
+   "fees": 221321.25072133515,
    "name": "(none)",
-   "near_bps": 2.1413496952893523,
-   "swaps": 152521,
-   "to_near": 61493.39545066522,
-   "volume": 287171196.68002594,
-   "volume_share": 0.19732532864011
+   "near_bps": 1.7476924664376217,
+   "swaps": 150913,
+   "to_near": 52040.84538194284,
+   "volume": 297768894.59287643,
+   "volume_share": 0.185521265980553
   },
   {
-   "bps": 2.8816417939414896,
-   "fee_share": 0.008169627941561723,
-   "fees": 55989.87193418064,
+   "bps": 2.7797655140556765,
+   "fee_share": 0.007310165075236411,
+   "fees": 58959.94770003995,
    "name": "lifi",
-   "near_bps": 0.8543301547836324,
-   "swaps": 54898,
-   "to_near": 16599.507980628474,
-   "volume": 194298514.31186417,
-   "volume_share": 0.13350927472574212
+   "near_bps": 0.7055228347278651,
+   "swaps": 56695,
+   "to_near": 14964.42387906597,
+   "volume": 212104033.24278027,
+   "volume_share": 0.13214882239658643
   },
   {
-   "bps": 23.533685818559857,
-   "fee_share": 0.035948632975274966,
-   "fees": 246370.99399042464,
+   "bps": 26.321887925607808,
+   "fee_share": 0.03719790365842682,
+   "fees": 300018.7316811094,
    "name": "rango",
-   "near_bps": 0.8783247445535782,
-   "swaps": 71965,
-   "to_near": 9195.0637069945,
-   "volume": 104688656.03539418,
-   "volume_share": 0.071935220857449
-  },
-  {
-   "bps": 67.0,
-   "fee_share": 0.047855489453817804,
-   "fees": 327973.6537615919,
-   "name": "zodl",
-   "near_bps": 0.0,
-   "swaps": 9777,
-   "to_near": 0.0,
-   "volume": 48951291.60620775,
-   "volume_share": 0.033636136963678474
-  },
-  {
-   "bps": 1.2167615157259886,
-   "fee_share": 0.00048207778015316687,
-   "fees": 3303.88034389852,
-   "name": "stableflow",
-   "near_bps": 0.26186086145249016,
-   "swaps": 519,
-   "to_near": 711.0324758036207,
-   "volume": 27153064.106627654,
-   "volume_share": 0.01865781582682992
+   "near_bps": 0.7086561494488407,
+   "swaps": 77672,
+   "to_near": 8077.312681998681,
+   "volume": 113980704.01676235,
+   "volume_share": 0.07101428285669677
   },
   {
    "bps": 67.00000000000001,
-   "fee_share": 0.020041498126406713,
-   "fees": 137352.7560243002,
+   "fee_share": 0.04454545859977552,
+   "fees": 359280.24638104654,
+   "name": "zodl",
+   "near_bps": 0.0,
+   "swaps": 10140,
+   "to_near": 0.0,
+   "volume": 53623917.37030544,
+   "volume_share": 0.03340972552212856
+  },
+  {
+   "bps": 1.1471430679118455,
+   "fee_share": 0.0003771320778224028,
+   "fees": 3041.74903788984,
+   "name": "stableflow",
+   "near_bps": 0.19465616440271036,
+   "swaps": 512,
+   "to_near": 516.1476518086508,
+   "volume": 26515864.69878393,
+   "volume_share": 0.016520385026156905
+  },
+  {
+   "bps": 67.0,
+   "fee_share": 0.019693829727719128,
+   "fees": 158840.07526632497,
    "name": "vizor",
    "near_bps": 0.0,
-   "swaps": 2050,
+   "swaps": 2111,
    "to_near": 0.0,
-   "volume": 20500411.346910473,
-   "volume_share": 0.014086546467938003
+   "volume": 23707473.92034701,
+   "volume_share": 0.01477065151790687
   },
   {
-   "bps": 2.8980697209002515,
-   "fee_share": 0.0007545484909659015,
-   "fees": 5171.235909334941,
+   "bps": 2.4120518997545504,
+   "fee_share": 0.0006116046139711034,
+   "fees": 4932.881225212714,
    "name": "cow",
-   "near_bps": 2.8980697209002515,
-   "swaps": 3210,
-   "to_near": 5171.235909334941,
-   "volume": 17843724.987156477,
-   "volume_share": 0.012261044763405051
+   "near_bps": 2.4120518997545504,
+   "swaps": 3503,
+   "to_near": 4932.881225212714,
+   "volume": 20450974.64824319,
+   "volume_share": 0.012741729496177662
   },
   {
-   "bps": 2.8303453336297015,
-   "fee_share": 0.0007162460884221824,
-   "fees": 4908.733549553755,
+   "bps": 2.2460573414954035,
+   "fee_share": 0.0005411241538346674,
+   "fees": 4364.422893458198,
    "name": "1click",
-   "near_bps": 2.8303453336297015,
-   "swaps": 515,
-   "to_near": 4908.733549553755,
-   "volume": 17343231.906117547,
-   "volume_share": 0.011917138540079496
+   "near_bps": 2.2460573414954035,
+   "swaps": 561,
+   "to_near": 4364.422893458198,
+   "volume": 19431484.730271433,
+   "volume_share": 0.012106548778275186
   },
   {
-   "bps": 29.81458845265099,
-   "fee_share": 0.006760718314129906,
-   "fees": 46334.025894310456,
+   "bps": 29.878430812981964,
+   "fee_share": 0.006028756945954237,
+   "fees": 48624.783513280505,
    "name": "layerzero-vt",
    "near_bps": 0.0,
-   "swaps": 5291,
+   "swaps": 5483,
    "to_near": 0.0,
-   "volume": 15540722.947725486,
-   "volume_share": 0.010678571870777472
+   "volume": 16274209.250692438,
+   "volume_share": 0.010139446926277829
   },
   {
-   "bps": 38.20269685941202,
-   "fee_share": 0.005820684226240098,
-   "fees": 39891.579730152174,
+   "bps": 35.90489910822937,
+   "fee_share": 0.004733014409427679,
+   "fees": 38174.00553493885,
    "name": "near-mobile",
-   "near_bps": 1.9398359430180436,
-   "swaps": 4857,
-   "to_near": 2025.5931268175455,
-   "volume": 10442084.724268377,
-   "volume_share": 0.007175120011078207
+   "near_bps": 1.9051625855148857,
+   "swaps": 4788,
+   "to_near": 2025.5644463775848,
+   "volume": 10631976.82852962,
+   "volume_share": 0.006624123059601496
   },
   {
-   "bps": 0.034323780267762734,
-   "fee_share": 4.939753923488016e-06,
-   "fees": 33.8541964873849,
-   "name": "new.intents-referral.near",
-   "near_bps": 0.034323780267762734,
-   "swaps": 8766,
-   "to_near": 33.8541964873849,
-   "volume": 9863189.95847352,
-   "volume_share": 0.006777341260182836
+   "bps": 7.273965979758623,
+   "fee_share": 0.0009211334508312273,
+   "fees": 7429.378068320857,
+   "name": "allbridgecore",
+   "near_bps": 2.273965979758622,
+   "swaps": 1385,
+   "to_near": 2322.5504525506544,
+   "volume": 10213655.231540402,
+   "volume_share": 0.00636349290759534
   }
  ],
  "growth": {
   "from_day": "2025-06-05",
   "from_fees": 42.94844820000001,
   "from_fronts": 5,
-  "to_fees": 228447.2533905769,
+  "to_fees": 268849.13948920264,
   "to_fronts": 149
  },
  "history": [
@@ -4748,81 +4784,81 @@
   },
   {
    "average": true,
-   "bps": 47.09221872532052,
-   "day": "2026-11-03 to 2026-12-02",
-   "fees": 228447.2533905769,
+   "bps": 50.25094993620503,
+   "day": "2026-11-05 to 2026-12-04",
+   "fees": 268849.13948920264,
    "front_ends": 149,
    "kinds": {
-    "Bitcoin": 0.3166376691754114,
-    "Everything else": 0.19719911344202887,
-    "Other UTXO coin": 0.00830648988333131,
-    "Stablecoin pair": 0.39891783518657226,
-    "Zcash": 0.07893889231265647
+    "Bitcoin": 0.3551291711638692,
+    "Everything else": 0.197226484563315,
+    "Other UTXO coin": 0.0075270836352249165,
+    "Stablecoin pair": 0.3631526940215861,
+    "Zcash": 0.07696456661600577
    },
-   "official_fees": 270881.26666666666,
-   "official_volume": 141230265.33333334,
-   "swaps": 24747.566666666666,
-   "to_near": 4762.036261807423,
+   "official_fees": 326891.86666666664,
+   "official_volume": 156809149.73333332,
+   "swaps": 25569.4,
+   "to_near": 4054.6593277799916,
    "top": "swapkit",
-   "top_share": 0.4019935058302917,
-   "volume": 48510615.88817124
+   "top_share": 0.4271210683363172,
+   "volume": 53501304.91672576
   }
  ],
  "kinds": [
   {
-   "bps": 10.933504913672516,
-   "fee_share": 0.09261763894804267,
-   "fees": 634747.3569960141,
+   "bps": 10.680380783491701,
+   "fee_share": 0.07718479072784477,
+   "fees": 622531.9370650577,
    "name": "Stablecoin pair",
    "near_bps": 0.0,
-   "swaps": 195927,
+   "swaps": 196277,
    "to_near": 0.0,
-   "volume": 580552496.2102983,
-   "volume_share": 0.39891783518657226
+   "volume": 582874290.4253788,
+   "volume_share": 0.3631526940215861
   },
   {
-   "bps": 84.4331232330229,
-   "fee_share": 0.5677096570378821,
-   "fees": 3890751.3562083174,
+   "bps": 83.92386115736694,
+   "fee_share": 0.5930994596425364,
+   "fees": 4783628.38069221,
    "name": "Bitcoin",
    "near_bps": 0.0,
-   "swaps": 75342,
+   "swaps": 86433,
    "to_near": 0.0,
-   "volume": 460808650.3528267,
-   "volume_share": 0.3166376691754114
+   "volume": 569996222.1378678,
+   "volume_share": 0.3551291711638692
   },
   {
-   "bps": 56.24103536268387,
-   "fee_share": 0.23550987005460033,
-   "fees": 1614047.4888103537,
+   "bps": 58.56614812316334,
+   "fee_share": 0.22986223192616154,
+   "fees": 1853947.8976324818,
    "name": "Everything else",
    "near_bps": 0.0,
-   "swaps": 355913,
+   "swaps": 375560,
    "to_near": 0.0,
-   "volume": 286987513.3702251,
-   "volume_share": 0.19719911344202887
+   "volume": 316556228.6482747,
+   "volume_share": 0.197226484563315
   },
   {
-   "bps": 55.04495725555533,
-   "fee_share": 0.09226976495831872,
-   "fees": 632363.2312716603,
+   "bps": 58.273946143980176,
+   "fee_share": 0.08925262140655575,
+   "fees": 719864.713869243,
    "name": "Zcash",
    "near_bps": 0.0,
-   "swaps": 23830,
+   "swaps": 24494,
    "to_near": 0.0,
-   "volume": 114881228.50850974,
-   "volume_share": 0.07893889231265647
+   "volume": 123531142.3891973,
+   "volume_share": 0.07696456661600577
   },
   {
-   "bps": 67.42571345828858,
-   "fee_share": 0.011893069001153925,
-   "fees": 81508.16843094678,
+   "bps": 70.7717802684527,
+   "fee_share": 0.010600896296899616,
+   "fees": 85501.25541707211,
    "name": "Other UTXO coin",
    "near_bps": 0.0,
-   "swaps": 36447,
+   "swaps": 38102,
    "to_near": 0.0,
-   "volume": 12088588.203277966,
-   "volume_share": 0.00830648988333131
+   "volume": 12081263.901055945,
+   "volume_share": 0.0075270836352249165
   }
  ],
  "kpis": [
@@ -4831,21 +4867,21 @@
    "kind": "usd",
    "name": "Swap value settled",
    "note": "30 days; official volume halved, because it counts both sides",
-   "value": 2118453980.0
+   "value": 2352137246.0
   },
   {
    "group": "Scale",
    "kind": "usd",
    "name": "Of which partner swaps",
-   "note": "69% of the total",
-   "value": 1455318476.6451373
+   "note": "68% of the total",
+   "value": 1605039147.5017729
   },
   {
    "group": "Scale",
    "kind": "num",
    "name": "Partner swaps completed",
-   "note": "22,915 a day",
-   "value": 687459
+   "note": "24,029 a day",
+   "value": 720866
   },
   {
    "group": "Scale",
@@ -4859,77 +4895,77 @@
    "kind": "pct",
    "name": "Swaps under $100",
    "note": "share of completed swaps",
-   "value": 0.6135347708008768
+   "value": 0.6070226644064223
   },
   {
    "group": "Scale",
    "kind": "pct",
    "name": "Swaps of $100K or more",
-   "note": "share of partner volume, from 1,936 swaps",
-   "value": 0.29358143232293166
+   "note": "share of partner volume, from 2,199 swaps",
+   "value": 0.2963418306571374
   },
   {
    "group": "Scale",
    "kind": "pct",
    "name": "Partner share of official swap count",
    "note": "counted per token, like the volume",
-   "value": 0.5674494083244294
+   "value": 0.5770922770712476
   },
   {
    "group": "Scale",
    "kind": "num",
    "name": "Swaps outside the partner API",
-   "note": "9 days; $1,824 each on average, against $2,117 for partner swaps",
-   "value": 134606.5
+   "note": "7 days; $1,946 each on average, against $2,227 for partner swaps",
+   "value": 99545.5
   },
   {
    "group": "Scale",
    "kind": "bytes",
    "name": "New contract state",
    "note": "30 days of intents.near storage growth",
-   "value": 1283465412
+   "value": 1328333744
   },
   {
    "group": "Scale",
    "kind": "usd",
    "name": "Held by the contract, six largest tokens",
    "note": "at today's prices",
-   "value": 143772078.2631146
+   "value": 152666730.80061123
   },
   {
    "group": "Take",
    "kind": "usd",
    "name": "Fees partners charge",
-   "note": "47 bps of partner volume",
-   "value": 6853417.601717307
+   "note": "50 bps of partner volume",
+   "value": 8065474.18467608
   },
   {
    "group": "Take",
    "kind": "bps",
    "name": "All-in cost to the user",
    "note": "dollars in minus dollars out",
-   "value": 57.615665608346056
+   "value": 62.4380785666031
   },
   {
    "group": "Take",
    "kind": "usd",
    "name": "Named to a NEAR wallet",
-   "note": "2.1% of partner fees",
-   "value": 142861.0878542227
+   "note": "1.5% of partner fees",
+   "value": 121639.77983339975
   },
   {
    "group": "Take",
    "kind": "usd",
    "name": "Fees on swaps outside the partner API",
-   "note": "19 bps; official fees less partner fees",
-   "value": 1273020.3982826928
+   "note": "23 bps; official fees less partner fees",
+   "value": 1741281.81532392
   },
   {
    "group": "Take",
    "kind": "usd",
    "name": "NEAR's revenue, official",
-   "note": "7.5 bps of swap value",
-   "value": 1598917.0
+   "note": "7.8 bps of swap value",
+   "value": 1845410.0
   },
   {
    "group": "Take",
@@ -4949,99 +4985,99 @@
    "group": "Customers",
    "kind": "pct",
    "name": "Coins with no exchange at home",
-   "note": "share of fees, from 40% of volume",
-   "value": 0.6718724909973548
+   "note": "share of fees, from 44% of volume",
+   "value": 0.6929529773459918
   },
   {
    "group": "Customers",
    "kind": "bps",
    "name": "Bitcoin swaps pay",
    "note": "stablecoin pairs pay 11",
-   "value": 84.4331232330229
+   "value": 83.92386115736694
   },
   {
    "group": "Concentration",
    "kind": "pct",
    "name": "Largest front-end, share of volume",
    "note": "swapkit",
-   "value": 0.4019935058302917
+   "value": 0.4271210683363172
   },
   {
    "group": "Concentration",
    "kind": "pct",
    "name": "Largest front-end, share of fees",
    "note": "swapkit",
-   "value": 0.8068541682265872
+   "value": 0.8219645852193119
   },
   {
    "group": "Concentration",
    "kind": "x",
    "name": "Front-ends that matter",
    "note": "effective number: 1 / sum of squared volume shares",
-   "value": 4.425088213116005
+   "value": 4.138174492285706
   },
   {
    "group": "Concentration",
    "kind": "pct",
    "name": "Largest 1% of swaps",
    "note": "share of partner volume",
-   "value": 0.5161203068567674
+   "value": 0.5048117639748912
   },
   {
    "group": "Token",
    "kind": "near",
    "name": "NEAR into the revenue wallets",
    "note": "30 days, read from chain",
-   "value": 491935.8813084876
+   "value": 575558.722147753
   },
   {
    "group": "Token",
    "kind": "near",
    "name": "Net new NEAR",
    "note": "30 days, from total supply on chain",
-   "value": 2659851.266253948
+   "value": 2660086.2891602516
   },
   {
    "group": "Token",
    "kind": "pct",
    "name": "Inflow against new supply",
    "note": "both read from chain, no prices",
-   "value": 0.1849486426364414
+   "value": 0.21636844056267365
   },
   {
    "group": "Token",
    "kind": "near",
    "name": "NEAR in the revenue wallets",
-   "note": "0.36% of supply",
-   "value": 4686642.653737592
+   "note": "0.37% of supply",
+   "value": 4847684.4123676885
   },
   {
    "group": "Token",
    "kind": "pct",
    "name": "Revenue against new issuance",
    "note": "dollars; the model's base case",
-   "value": 0.17976920024620974
+   "value": 0.23807673863908735
   },
   {
    "group": "Token",
    "kind": "x",
    "name": "All NEAR at today's price, over a year of this revenue",
-   "note": "supply x $3.34, against $19.5M a year",
-   "value": 225.77035254798173
+   "note": "supply x $2.91, against $22.5M a year",
+   "value": 170.4880055831524
   },
   {
    "group": "Token",
    "kind": "pct",
    "name": "Cut that would match issuance",
    "note": "NEAR's share of partner fees, at today's volume",
-   "value": 1.0853301475773132
+   "value": 0.7473279192282447
   },
   {
    "group": "Token",
    "kind": "x",
    "name": "Volume that would match issuance",
    "note": "at the published half of partner fees",
-   "value": 1.8215656850181934
+   "value": 1.3465325134481798
   },
   {
    "group": "Privacy",
@@ -5055,176 +5091,176 @@
    "kind": "pct",
    "name": "Swaps that fail or refund",
    "note": "ordinary days; 62% on 2026-11-05",
-   "value": 0.016110781995032294
+   "value": 0.017292365241713986
   },
   {
    "group": "Growth",
    "kind": "x",
    "name": "Partner fees a day, against a year ago",
-   "note": "$212,455 then, $228,447 now",
-   "value": 1.0752755498708642
+   "note": "$212,455 then, $268,849 now",
+   "value": 1.2654426875612654
   },
   {
    "group": "Growth",
    "kind": "x",
    "name": "Official fees, against the same days a year ago",
-   "note": "$8.1M then, $8.1M now; every day counted, not sampled",
-   "value": 1.0079225437274157
+   "note": "$7.9M then, $9.8M now; every day counted, not sampled",
+   "value": 1.2360390410004112
   },
   {
    "group": "Growth",
    "kind": "x",
    "name": "Official revenue, against six months ago",
-   "note": "$0.81M then, $1.60M now",
-   "value": 1.9668278917807174
+   "note": "$0.82M then, $1.85M now",
+   "value": 2.2377122929211843
   }
  ],
  "model": {
   "breakeven": {
-   "cut": 1.0853301475773132,
-   "growth_at_half": 1.8215656850181934,
-   "growth_at_todays_cut": 5.562688150308351
+   "cut": 0.7473279192282447,
+   "growth_at_half": 1.3465325134481798,
+   "growth_at_todays_cut": 4.200326355763597
   },
   "inputs": {
    "days": 30,
-   "fees_to_near": 142861.0878542227,
-   "issued_near": 2659851.266253948,
+   "fees_to_near": 121639.77983339975,
+   "issued_near": 2660086.2891602516,
    "max_inflation": 0.025,
-   "official_volume": 4236907960.0,
-   "partner_fees": 6853417.601717307,
-   "partner_volume": 1455318476.6451373,
-   "price": 3.3439,
-   "rest_volume": 663135503.3548627,
-   "revenue": 1598917.0,
-   "supply": 1313442786.3324351,
+   "official_volume": 4704274492.0,
+   "partner_fees": 8065474.18467608,
+   "partner_volume": 1605039147.5017729,
+   "price": 2.9139371499999998,
+   "rest_volume": 747098098.4982271,
+   "revenue": 1845410.0,
+   "supply": 1313645339.3749406,
    "top_front": {
-    "fees": 5529708.55854307,
+    "fees": 6629534.142804342,
     "name": "swapkit",
     "to_near": 0.0,
-    "volume": 585028576.5261782
+    "volume": 685546035.402569
    }
   },
   "issuance_basis": "measured",
   "scenarios": [
    {
-    "covered": 0.17976920024620974,
-    "cut": 0.02084523316052199,
+    "covered": 0.23807673863908735,
+    "cut": 0.01508154102885954,
     "growth": 1.0,
-    "issuance": 8894276.649226578,
-    "multiple": 225.77035254798173,
+    "issuance": 7751324.260189699,
+    "multiple": 170.4880055831524,
     "name": "Today",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 0.0,
-    "revenue": 1598917.0,
-    "revenue_year": 19453490.166666668
+    "revenue": 1845410.0,
+    "revenue_year": 22452488.333333332
    },
    {
-    "covered": 0.5489782818290257,
+    "covered": 0.7426482390976327,
     "cut": 0.5,
     "growth": 1.0,
-    "issuance": 8894276.649226578,
-    "multiple": 73.93107716690295,
+    "issuance": 7751324.260189699,
+    "multiple": 54.65471566409161,
     "name": "NEAR takes its published half of partner fees",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 0.0,
-    "revenue": 4882764.713004431,
-    "revenue_year": 59406970.67488725
+    "revenue": 5756507.31250464,
+    "revenue_year": 70037505.63547312
    },
    {
-    "covered": 0.18722495555389432,
-    "cut": 0.02084523316052199,
+    "covered": 0.24771506718038286,
+    "cut": 0.01508154102885954,
     "growth": 1.0,
-    "issuance": 8894276.649226578,
-    "multiple": 216.77962532709643,
+    "issuance": 7751324.260189699,
+    "multiple": 163.8544994792864,
     "name": "Swaps outside the partner API pay 1 bp more",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 1,
-    "revenue": 1665230.5503354862,
-    "revenue_year": 20260305.02908175
+    "revenue": 1920119.8098498227,
+    "revenue_year": 23361457.686506175
    },
    {
-    "covered": 0.21704797678463275,
-    "cut": 0.02084523316052199,
+    "covered": 0.2862683813455649,
+    "cut": 0.01508154102885954,
     "growth": 1.0,
-    "issuance": 8894276.649226578,
-    "multiple": 186.99347636457247,
+    "issuance": 7751324.260189699,
+    "multiple": 141.7873261291917,
     "name": "Swaps outside the partner API pay 5 bps more",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 5,
-    "revenue": 1930484.7516774314,
-    "revenue_year": 23487564.47874208
+    "revenue": 2218959.0492491135,
+    "revenue_year": 26997335.099197548
    },
    {
-    "covered": 1.6469348454870771,
+    "covered": 2.227944717292898,
     "cut": 0.5,
     "growth": 3,
-    "issuance": 8894276.649226578,
-    "multiple": 24.64369238896765,
+    "issuance": 7751324.260189699,
+    "multiple": 18.2182385546972,
     "name": "Published half, and volume triples",
-    "partner_fees": 20560252.80515192,
+    "partner_fees": 24196422.55402824,
     "rest_bps": 0.0,
-    "revenue": 14648294.139013292,
-    "revenue_year": 178220912.02466172
+    "revenue": 17269521.93751392,
+    "revenue_year": 210112516.90641937
    },
    {
-    "covered": 0.08988460012310487,
-    "cut": 0.02084523316052199,
+    "covered": 0.11903836931954367,
+    "cut": 0.01508154102885954,
     "growth": 0.5,
-    "issuance": 8894276.649226578,
-    "multiple": 451.54070509596346,
+    "issuance": 7751324.260189699,
+    "multiple": 340.9760111663048,
     "name": "Nothing changes but volume halves",
-    "partner_fees": 3426708.8008586536,
+    "partner_fees": 4032737.09233804,
     "rest_bps": 0.0,
-    "revenue": 799458.5,
-    "revenue_year": 9726745.083333334
+    "revenue": 922705.0,
+    "revenue_year": 11226244.166666666
    },
    {
-    "covered": 0.2808893753847027,
-    "cut": 0.02084523316052199,
+    "covered": 0.371994904123574,
+    "cut": 0.01508154102885954,
     "growth": 1.0,
-    "issuance": 5692337.05550501,
-    "multiple": 225.77035254798173,
+    "issuance": 4960847.526521407,
+    "multiple": 170.4880055831524,
     "name": "Issuance at the 1.6% cap already voted in",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 0.0,
-    "revenue": 1598917.0,
-    "revenue_year": 19453490.166666668
+    "revenue": 1845410.0,
+    "revenue_year": 22452488.333333332
    },
    {
-    "covered": 0.8577785653578526,
+    "covered": 1.160387873590051,
     "cut": 0.5,
     "growth": 1.0,
-    "issuance": 5692337.05550501,
-    "multiple": 73.93107716690295,
+    "issuance": 4960847.526521407,
+    "multiple": 54.65471566409161,
     "name": "Published half, at the 1.6% cap",
-    "partner_fees": 6853417.601717307,
+    "partner_fees": 8065474.18467608,
     "rest_bps": 0.0,
-    "revenue": 4882764.713004431,
-    "revenue_year": 59406970.67488725
+    "revenue": 5756507.31250464,
+    "revenue_year": 70037505.63547312
    },
    {
-    "covered": 0.17976920024620974,
-    "cut": 0.02084523316052199,
+    "covered": 0.23807673863908735,
+    "cut": 0.01508154102885954,
     "growth": 1.0,
-    "issuance": 8894276.649226578,
-    "multiple": 225.77035254798173,
+    "issuance": 7751324.260189699,
+    "multiple": 170.4880055831524,
     "name": "The largest integrator (SwapKit) leaves",
-    "partner_fees": 1323709.043174237,
+    "partner_fees": 1435940.0418717377,
     "rest_bps": 0.0,
-    "revenue": 1598917.0,
-    "revenue_year": 19453490.166666668
+    "revenue": 1845410.0,
+    "revenue_year": 22452488.333333332
    }
   ],
   "today": {
-   "covered": 0.17976920024620974,
-   "cut": 0.02084523316052199,
+   "covered": 0.23807673863908735,
+   "cut": 0.01508154102885954,
    "growth": 1.0,
-   "issuance": 8894276.649226578,
-   "multiple": 225.77035254798173,
-   "partner_fees": 6853417.601717307,
+   "issuance": 7751324.260189699,
+   "multiple": 170.4880055831524,
+   "partner_fees": 8065474.18467608,
    "rest_bps": 0.0,
-   "revenue": 1598917.0,
-   "revenue_year": 19453490.166666668
+   "revenue": 1845410.0,
+   "revenue_year": 22452488.333333332
   }
  },
  "monthly": [
@@ -5308,77 +5344,77 @@
   }
  ],
  "official": {
-  "fee_bps": 38.36022909499313,
-  "fees": 8126438.0,
-  "rest_bps": 19.196987521288893,
-  "rest_fees": 1273020.3982826928,
-  "rest_value": 663135503.3548627,
-  "revenue": 1598917.0,
-  "revenue_bps": 7.547565418437837,
-  "swap_value": 2118453980.0,
-  "volume": 4236907960.0
+  "fee_bps": 41.692958251807724,
+  "fees": 9806756.0,
+  "rest_bps": 23.307271412203335,
+  "rest_fees": 1741281.81532392,
+  "rest_value": 747098098.4982271,
+  "revenue": 1845410.0,
+  "revenue_bps": 7.845673134670476,
+  "swap_value": 2352137246.0,
+  "volume": 4704274492.0
  },
  "outside": {
-  "average": 1824.0840722344387,
-  "days": 9,
-  "partner_average": 2116.9531225064147,
-  "swaps": 134606.5,
-  "value": 245533572.66922498
+  "average": 1946.2469045544844,
+  "days": 7,
+  "partner_average": 2226.5430017531316,
+  "swaps": 99545.5,
+  "value": 193740121.23732844
  },
  "partner": {
-  "all_in_bps": 57.615665608346056,
-  "bps": 47.09221872532052,
-  "done": 687459,
-  "fee_share_of_official": 0.8433482913076193,
-  "fees": 6853417.601717307,
+  "all_in_bps": 62.4380785666031,
+  "bps": 50.25094993620503,
+  "done": 720866,
+  "fee_share_of_official": 0.8224405893932795,
+  "fees": 8065474.18467608,
   "front_end_count": 149,
-  "near_cut": 0.02084523316052199,
-  "no_fee_share": 0.25370067972302546,
-  "not_done_share": 0.07403825561300977,
-  "not_done_share_calm": 0.016110781995032294,
-  "one_side_share": 0.34348597854486723,
+  "near_cut": 0.01508154102885954,
+  "no_fee_share": 0.24161723843171415,
+  "not_done_share": 0.06024909983548043,
+  "not_done_share_calm": 0.017292365241713986,
+  "one_side_share": 0.3411873924940545,
   "refund_reasons": {
-   "AMOUNT_LESS_THAN_MIN_AMOUNT_OUT": 131,
-   "AMOUNT_LESS_THAN_MIN_WITHDRAWABLE": 2,
-   "AMOUNT_MORE_THAN_BALANCE": 272,
+   "AMOUNT_LESS_THAN_MIN_AMOUNT_OUT": 114,
+   "AMOUNT_LESS_THAN_MIN_WITHDRAWABLE": 1,
+   "AMOUNT_MORE_THAN_BALANCE": 55,
    "FEE_ESTIMATION_FAILED": 1,
-   "INSUFFICIENT_BALANCE": 2286,
-   "INTENT_SUBMIT_FAILED": 41760,
-   "NO_LIQUIDITY": 4248,
+   "INSUFFICIENT_BALANCE": 1853,
+   "INTENT_SUBMIT_FAILED": 32861,
+   "NO_LIQUIDITY": 4127,
    "PARTIAL_DEPOSIT": 44,
-   "QUOTE_EXPIRED": 5665,
-   "UNKNOWN": 26
+   "QUOTE_EXPIRED": 6593,
+   "UNKNOWN": 11
   },
-  "share_of_official": 0.6869719570897345,
-  "swaps": 742427,
-  "to_near": 142861.0878542227,
-  "top_1pct_share": 0.5161203068567674,
+  "share_of_official": 0.682374784988109,
+  "swaps": 767082,
+  "to_near": 121639.77983339975,
+  "top_1pct_share": 0.5048117639748912,
   "top_front": {
-   "bps": 94.52031542420958,
-   "fee_share": 0.8068541682265872,
-   "fees": 5529708.55854307,
+   "bps": 96.70443413637891,
+   "fee_share": 0.8219645852193119,
+   "fees": 6629534.142804342,
    "name": "swapkit",
    "near_bps": 0.0,
-   "swaps": 296554,
+   "swaps": 322849,
    "to_near": 0.0,
-   "volume": 585028576.5261782,
-   "volume_share": 0.4019935058302917
+   "volume": 685546035.402569,
+   "volume_share": 0.4271210683363172
   },
   "top_front_by_fees": {
-   "bps": 94.52031542420958,
-   "fee_share": 0.8068541682265872,
-   "fees": 5529708.55854307,
+   "bps": 96.70443413637891,
+   "fee_share": 0.8219645852193119,
+   "fees": 6629534.142804342,
    "name": "swapkit",
    "near_bps": 0.0,
-   "swaps": 296554,
+   "swaps": 322849,
    "to_near": 0.0,
-   "volume": 585028576.5261782,
-   "volume_share": 0.4019935058302917
+   "volume": 685546035.402569,
+   "volume_share": 0.4271210683363172
   },
-  "top_front_fee_share_of_official": 0.6804590841083228,
-  "utxo_fee_share": 0.6718724909973548,
-  "utxo_volume_share": 0.4038830513713992,
-  "volume": 1455318476.6451373,
+  "top_front_fee_share_of_official": 0.6760170379281735,
+  "utxo_fee_share": 0.6929529773459918,
+  "utxo_volume_share": 0.4396208214150999,
+  "volume": 1605039147.5017729,
   "worst_day": {
    "both_sides": 78687867.88133465,
    "day": "2026-11-05",
@@ -5394,235 +5430,235 @@
   }
  },
  "peers": {
-  "reported": 4236907960.0,
+  "reported": 4704274492.0,
   "rows": [
    {
     "name": "THORChain",
     "near": false,
     "note": "as DefiLlama reports it",
-    "volume": 5812893942.0
+    "volume": 6099127600.0
    },
    {
     "name": "NEAR Intents",
     "near": true,
     "note": "official volume, halved to one side",
-    "volume": 2118453980.0
+    "volume": 2352137246.0
    },
    {
     "name": "Chainflip",
     "near": false,
     "note": "as DefiLlama reports it",
-    "volume": 763287833.0
+    "volume": 628191879.0
    },
    {
     "name": "Maya",
     "near": false,
     "note": "as DefiLlama reports it",
-    "volume": 112702389.0
+    "volume": 115254159.0
    }
   ]
  },
- "price": 3.3439,
+ "price": 2.9139371499999998,
  "recipients": [
   {
    "name": "ledgerswapkit.near",
    "near": false,
-   "share": 0.514161091143277,
-   "usd": 3523760.6721595116
+   "share": 0.5021692420957844,
+   "usd": 4050233.0584619013
   },
   {
    "name": "trustswapkit.near",
    "near": false,
-   "share": 0.11645933621244606,
-   "usd": 798144.4646826916
+   "share": 0.1207539227349092,
+   "usd": 973937.6465167801
   },
   {
    "name": "tangemswapkit.near",
    "near": false,
-   "share": 0.06468580963577339,
-   "usd": 443318.8663391443
+   "share": 0.07096609276624523,
+   "usd": 572375.1891934788
   },
   {
    "name": "zodlswaps.near",
    "near": false,
-   "share": 0.047855489453817804,
-   "usd": 327973.6537615919
+   "share": 0.04454545859977552,
+   "usd": 359280.24638104654
   },
   {
    "name": "thorswap.near",
    "near": false,
-   "share": 0.03744598462161885,
-   "usd": 256632.9701194382
+   "share": 0.037956544229298325,
+   "usd": 306137.5276209215
   },
   {
    "name": "trezorswapkit.near",
    "near": false,
-   "share": 0.024258896558748234,
-   "usd": 166256.34867396456
-  },
-  {
-   "name": "buybacks.multisignature.near",
-   "near": true,
-   "share": 0.020602166436826993,
-   "usd": 141195.25009165966
-  },
-  {
-   "name": "rangotw.near",
-   "near": false,
-   "share": 0.01746294912798269,
-   "usd": 119680.88293161047
+   "share": 0.036398617868379404,
+   "usd": 293572.1127753036
   },
   {
    "name": "swapkit.near",
    "near": false,
-   "share": 0.01743754727575757,
-   "usd": 119506.7934304546
+   "share": 0.020152914142382714,
+   "usd": 162542.80876138125
+  },
+  {
+   "name": "rangotw.near",
+   "near": false,
+   "share": 0.01879692078243398,
+   "usd": 151606.07932212256
+  },
+  {
+   "name": "buybacks.multisignature.near",
+   "near": true,
+   "share": 0.014878159882248597,
+   "usd": 119999.41444575936
   },
   {
    "name": "onekeyoky.near",
    "near": false,
-   "share": 0.004718873409740603,
-   "usd": 32340.41008659201
+   "share": 0.005765913905876577,
+   "usd": 46504.829758912354
   }
  ],
  "routes": [
   {
-   "bps": 79.3330595501717,
-   "fee_share": 0.904905260433025,
-   "fees": 6201693.6397382775,
+   "bps": 79.9276362626109,
+   "fee_share": 0.920714609046844,
+   "fees": 7425999.91072145,
    "name": "cross asset",
    "near_bps": 0.0,
-   "swaps": 449937,
+   "swaps": 482844,
    "to_near": 0.0,
-   "volume": 781728786.8264065,
-   "volume_share": 0.537153069497531
+   "volume": 929090394.5066664,
+   "volume_share": 0.5788584010257857
   },
   {
-   "bps": 10.933504913672516,
-   "fee_share": 0.09261763894804267,
-   "fees": 634747.3569960141,
+   "bps": 10.680380783491701,
+   "fee_share": 0.07718479072784477,
+   "fees": 622531.9370650577,
    "name": "stable pair",
    "near_bps": 0.0,
-   "swaps": 195927,
+   "swaps": 196277,
    "to_near": 0.0,
-   "volume": 580552496.2102983,
-   "volume_share": 0.39891783518657226
+   "volume": 582874290.4253788,
+   "volume_share": 0.3631526940215861
   },
   {
-   "bps": 1.8247116367744958,
-   "fee_share": 0.002477100618932207,
-   "fees": 16976.604983014822,
+   "bps": 1.8202991907563033,
+   "fee_share": 0.0021006002253115994,
+   "fees": 16942.33688957546,
    "name": "same asset",
    "near_bps": 0.0,
-   "swaps": 41595,
+   "swaps": 41745,
    "to_near": 0.0,
-   "volume": 93037193.60843234,
-   "volume_share": 0.06392909531589654
+   "volume": 93074462.5697285,
+   "volume_share": 0.05798890495262869
   }
  ],
  "sizes": [
   {
    "from": 0,
-   "swaps": 49489,
-   "volume": 11963.420409857754
+   "swaps": 48577,
+   "volume": 12072.954237235323
   },
   {
    "from": 1,
-   "swaps": 156941,
-   "volume": 765635.8024399369
+   "swaps": 161776,
+   "volume": 788628.9894270754
   },
   {
    "from": 10,
-   "swaps": 215350,
-   "volume": 8857210.911503939
+   "swaps": 227229,
+   "volume": 9396977.917926917
   },
   {
    "from": 100,
-   "swaps": 166079,
-   "volume": 60144770.154464304
+   "swaps": 174953,
+   "volume": 64063295.5762337
   },
   {
    "from": 1000,
-   "swaps": 75509,
-   "volume": 266995775.41392472
+   "swaps": 81734,
+   "volume": 289245102.7584141
   },
   {
    "from": 10000,
-   "swaps": 22155,
-   "volume": 691288638.0828879
+   "swaps": 24398,
+   "volume": 765892830.0584884
   },
   {
    "from": 100000,
-   "swaps": 1936,
-   "volume": 427254482.85950637
+   "swaps": 2199,
+   "volume": 475640239.24704653
   }
  ],
  "tokens": {
-  "days": 9,
-  "from": "2026-11-03",
-  "gap": 491067145.33844995,
-  "listed_share": 0.9544026847240634,
-  "official": 1189008600.0,
-  "partner": 697941454.66155,
+  "days": 7,
+  "from": "2026-11-05",
+  "gap": 387480242.4746569,
+  "listed_share": 0.953326317460218,
+  "official": 907115417.0,
+  "partner": 519635174.5253431,
   "rows": [
    {
-    "official": 564056000.0,
-    "partner": 231756731.04923895,
-    "share": 0.41087539366523707,
+    "official": 410619000.0,
+    "partner": 173184771.06715253,
+    "share": 0.42176511819266166,
     "stable": true,
     "symbol": "USDT"
    },
    {
-    "official": 239320000.0,
-    "partner": 108805145.59156972,
-    "share": 0.45464292826161506,
+    "official": 179360000.0,
+    "partner": 81989052.03531551,
+    "share": 0.4571200492602337,
     "stable": true,
     "symbol": "USDC"
    },
    {
-    "official": 125999000.0,
-    "partner": 96570509.23477243,
-    "share": 0.7664386958211766,
+    "official": 105190000.0,
+    "partner": 77519085.30859098,
+    "share": 0.7369434861544917,
     "stable": false,
     "symbol": "BTC"
    },
    {
-    "official": 84055000.0,
-    "partner": 41597533.963288285,
-    "share": 0.4948847060054522,
+    "official": 67756000.0,
+    "partner": 26794136.623990647,
+    "share": 0.39545038998746457,
     "stable": false,
     "symbol": "ZEC"
    },
    {
-    "official": 62340000.0,
-    "partner": 36471360.597667605,
-    "share": 0.5850394706074367,
+    "official": 55041000.0,
+    "partner": 30407833.568909306,
+    "share": 0.552457869023261,
     "stable": false,
     "symbol": "ETH"
    },
    {
-    "official": 27274000.0,
-    "partner": 20245667.239777546,
-    "share": 0.7423064911555894,
+    "official": 22585000.0,
+    "partner": 16324839.915274007,
+    "share": 0.7228177956729691,
     "stable": false,
     "symbol": "SOL"
    },
    {
-    "official": 20357000.0,
-    "partner": 6080897.459397116,
-    "share": 0.2987128486219539,
+    "official": 14144000.0,
+    "partner": 4062978.2691254164,
+    "share": 0.2872580789822834,
     "stable": false,
     "symbol": "wNEAR"
    },
    {
-    "official": 11392000.0,
-    "partner": 11410830.203177167,
-    "share": 1.001652932160917,
+    "official": 10082000.0,
+    "partner": 10185310.110559706,
+    "share": 1.010246985772635,
     "stable": false,
     "symbol": "XRP"
    }
   ],
-  "stable_gap_share": 0.9424660716004809,
+  "stable_gap_share": 0.8640574155711434,
   "to": "2026-11-11"
  },
  "tripwires": [
@@ -5630,7 +5666,7 @@
    "bad": "below",
    "limit": 0.4,
    "name": "Partner swaps fall below 40% of official volume, counted the same way",
-   "now": 0.6869719570897345,
+   "now": 0.682374784988109,
    "tripped": false,
    "unit": "share"
   },
@@ -5638,7 +5674,7 @@
    "bad": "above",
    "limit": 0.6,
    "name": "One front-end carries more than 60% of partner volume",
-   "now": 0.4019935058302917,
+   "now": 0.4271210683363172,
    "tripped": false,
    "unit": "share"
   },
@@ -5646,7 +5682,7 @@
    "bad": "above",
    "limit": 0.85,
    "name": "One front-end produces more than 85% of partner fees",
-   "now": 0.8068541682265872,
+   "now": 0.8219645852193119,
    "tripped": false,
    "unit": "share"
   },
@@ -5654,7 +5690,7 @@
    "bad": "below",
    "limit": 0.1,
    "name": "NEAR is still named on under 10% of partner fees",
-   "now": 0.02084523316052199,
+   "now": 0.01508154102885954,
    "tripped": true,
    "unit": "share"
   },
@@ -5662,7 +5698,7 @@
    "bad": "above",
    "limit": 0.05,
    "name": "More than 5% of swaps fail or refund on ordinary days",
-   "now": 0.016110781995032294,
+   "now": 0.017292365241713986,
    "tripped": false,
    "unit": "share"
   },
@@ -5670,7 +5706,7 @@
    "bad": "below",
    "limit": 0.1,
    "name": "Revenue covers under 10% of new NEAR issued",
-   "now": 0.17976920024620974,
+   "now": 0.23807673863908735,
    "tripped": false,
    "unit": "share"
   },
@@ -5686,7 +5722,7 @@
    "bad": "below",
    "limit": 1.0,
    "name": "Partner fees a day fall below their level a year ago",
-   "now": 1.0752755498708642,
+   "now": 1.2654426875612654,
    "tripped": false,
    "unit": "share"
   },
@@ -5701,7 +5737,7 @@
  ],
  "window": {
   "days": 30,
-  "from": "2026-11-03",
-  "to": "2026-12-02"
+  "from": "2026-11-05",
+  "to": "2026-12-04"
  }
 }
