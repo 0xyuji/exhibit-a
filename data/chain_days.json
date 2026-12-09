@@ -1493,6 +1493,24 @@
     "buybacks.multisignature.near": 2728045.165903426,
     "fefundsadmin.sputnik-dao.near": 2154660.1171238734
    }
+  },
+  "2026-12-08": {
+   "block": 228182714,
+   "holdings": {
+    "eth-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599.omft.near": 127.9091314,
+    "eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near": 21884509.799522,
+    "eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near": 12937353.769682,
+    "nbtc.bridge.near": 278.48432053,
+    "wrap.near": 17611032.907125324,
+    "zec.omft.near": 33935.60278013
+   },
+   "state_bytes": 14859033838,
+   "supply": 1313850838.1616573,
+   "wallets": {
+    "1csfundsadmin.sputnik-dao.near": 270.87589141242086,
+    "buybacks.multisignature.near": 2740053.799891185,
+    "fefundsadmin.sputnik-dao.near": 2160421.717181955
+   }
   }
  },
  "tokens": [
