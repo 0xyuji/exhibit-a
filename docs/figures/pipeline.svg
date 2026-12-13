@@ -45,7 +45,7 @@
 <text x="576.0" y="197.0" fill="#9a968e" font-size="9.5" font-weight="400" text-anchor="start">every figure here</text>
 <line x1="509.0" y1="178.7" x2="559.0" y2="183.0" stroke="#c8a46a" stroke-opacity="0.8" marker-end="url(#tip)"/>
 <rect x="564.0" y="218.0" width="248.0" height="46.0" rx="9" fill="#121316" stroke="#ece7de" stroke-opacity="0.55"/>
-<text x="576.0" y="238.0" fill="#ece7de" font-size="11" font-weight="500" text-anchor="start">4 checks, 9 tripwires</text>
+<text x="576.0" y="238.0" fill="#ece7de" font-size="11" font-weight="500" text-anchor="start">3 checks, 9 tripwires</text>
 <text x="576.0" y="255.0" fill="#9a968e" font-size="9.5" font-weight="400" text-anchor="start">printed on every build</text>
 <line x1="509.0" y1="228.0" x2="559.0" y2="241.0" stroke="#c8a46a" stroke-opacity="0.8" marker-end="url(#tip)"/>
 </svg>
