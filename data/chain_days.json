@@ -1547,6 +1547,60 @@
     "buybacks.multisignature.near": 2771357.6920578135,
     "fefundsadmin.sputnik-dao.near": 2168989.3282618155
    }
+  },
+  "2026-12-13": {
+   "block": 228923368,
+   "holdings": {
+    "eth-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599.omft.near": 131.55831467,
+    "eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near": 23234890.098867,
+    "eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near": 12181688.234884,
+    "nbtc.bridge.near": 256.54524805,
+    "wrap.near": 17070252.66015265,
+    "zec.omft.near": 34383.04985414
+   },
+   "state_bytes": 15097071453,
+   "supply": 1314291431.9832063,
+   "wallets": {
+    "1csfundsadmin.sputnik-dao.near": 270.87589141242086,
+    "buybacks.multisignature.near": 2815306.298627462,
+    "fefundsadmin.sputnik-dao.near": 2177262.9735966153
+   }
+  },
+  "2026-12-14": {
+   "block": 229066897,
+   "holdings": {
+    "eth-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599.omft.near": 130.68491882,
+    "eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near": 22537584.155038,
+    "eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near": 12192877.347948,
+    "nbtc.bridge.near": 233.68070091,
+    "wrap.near": 16806656.548660494,
+    "zec.omft.near": 36538.70609387
+   },
+   "state_bytes": 15149581774,
+   "supply": 1314397024.1100826,
+   "wallets": {
+    "1csfundsadmin.sputnik-dao.near": 270.87589141242086,
+    "buybacks.multisignature.near": 2841714.912595306,
+    "fefundsadmin.sputnik-dao.near": 2187415.84044266
+   }
+  },
+  "2026-12-15": {
+   "block": 229217333,
+   "holdings": {
+    "eth-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599.omft.near": 127.99593806,
+    "eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near": 21756065.153279,
+    "eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near": 11679242.336569,
+    "nbtc.bridge.near": 252.07265772,
+    "wrap.near": 16674563.399941474,
+    "zec.omft.near": 38763.71882857
+   },
+   "state_bytes": 15199404846,
+   "supply": 1314473390.3817008,
+   "wallets": {
+    "1csfundsadmin.sputnik-dao.near": 270.87589141242086,
+    "buybacks.multisignature.near": 2870361.2696693796,
+    "fefundsadmin.sputnik-dao.near": 2202073.6010843995
+   }
   }
  },
  "tokens": [
