@@ -133,7 +133,7 @@
    "volume_share": 0.007411622219001299
   }
  ],
- "built": "2026-12-16 14:59 UTC",
+ "built": "2026-12-17 10:21 UTC",
  "capture": {
   "front_end": 0.193,
   "partners": 0.104,
@@ -143,8 +143,8 @@
   "what": "NEAR's own revenue dashboard: its capture over the last 30 days, as shares of gross fees, by mechanism"
  },
  "chain": {
-  "block": 229307151,
-  "block_before": 224831038,
+  "block": 229428606,
+  "block_before": 224948451,
   "fee_pips": 1,
   "held": {
    "tokens_listed": 166,
@@ -152,51 +152,51 @@
    "top": [
     {
      "symbol": "wNEAR",
-     "usd": 36667667.22822587
+     "usd": 37991731.807786345
     },
     {
      "symbol": "USDC",
-     "usd": 34901044.10080249
+     "usd": 34907641.63458432
     },
     {
      "symbol": "ZEC",
-     "usd": 23649239.656063717
+     "usd": 25581382.873854
     },
     {
      "symbol": "USDT",
-     "usd": 22033584.032832637
+     "usd": 22622058.2951203
     },
     {
      "symbol": "BTC",
-     "usd": 14695478.4384486
+     "usd": 15945552.9610085
     },
     {
      "symbol": "WBTC",
-     "usd": 5545372.8838149
+     "usd": 5773738.13536191
     },
     {
      "symbol": "ETH",
-     "usd": 5104037.582742692
+     "usd": 4901521.922420024
     },
     {
      "symbol": "PRL",
-     "usd": 3454305.130391474
+     "usd": 3508651.5813472914
     }
    ],
-   "total": 168208370.1275657
+   "total": 173637691.83423293
   },
   "max_inflation": 0.025,
-  "moved": 756134.4398905905,
-  "moved_usd": 1642077.367510759,
+  "moved": 776809.1464821389,
+  "moved_usd": 1790768.8813564316,
   "protocol_version": 89,
-  "supply": 1314524850.5484772,
-  "time": 1797432009,
+  "supply": 1314602452.2303967,
+  "time": 1797502039,
   "wallets": [
    {
     "account": "fefundsadmin.sputnik-dao.near",
-    "before": 2025191.1831634021,
+    "before": 2026707.8401503451,
     "label": "Front-end fees",
-    "now": 2206612.509469479
+    "now": 2214024.6789524574
    },
    {
     "account": "1csfundsadmin.sputnik-dao.near",
@@ -206,9 +206,9 @@
    },
    {
     "account": "buybacks.multisignature.near",
-    "before": 2310567.7294550557,
+    "before": 2318834.774850166,
     "label": "Buybacks",
-    "now": 2885280.8430395694
+    "now": 2908327.0825301926
    }
   ],
   "window_days": 30
@@ -1935,7 +1935,7 @@
    ]
   },
   {
-   "detail": "The three wallets hold 756,134 NEAR more than 30 days earlier, about $1,642,077 at today's price, against $2,094,068 of official revenue. The gap includes price moves and anything the wallets paid out.",
+   "detail": "The three wallets hold 776,809 NEAR more than 30 days earlier, about $1,790,769 at today's price, against $2,094,068 of official revenue. The gap includes price moves and anything the wallets paid out.",
    "name": "The revenue wallets grew by about what the official revenue says"
   },
   {
@@ -5106,35 +5106,35 @@
    "kind": "near",
    "name": "NEAR in the revenue wallets",
    "note": "0.39% of supply",
-   "value": 5092164.22840046
+   "value": 5122622.637374062
   },
   {
    "group": "Token",
    "kind": "pct",
    "name": "Revenue against new issuance",
    "note": "dollars; the model's base case",
-   "value": 0.35699241173044033
+   "value": 0.3362813133116884
   },
   {
    "group": "Token",
    "kind": "x",
    "name": "All NEAR at today's price, over a year of this revenue",
-   "note": "supply x $2.17, against $25.5M a year",
-   "value": 112.04719956401595
+   "note": "supply x $2.31, against $25.5M a year",
+   "value": 118.94803076055932
   },
   {
    "group": "Token",
    "kind": "pct",
    "name": "Cut that would match issuance",
    "note": "NEAR's share of partner fees, at today's volume",
-   "value": 0.438521665924815
+   "value": 0.4803632359126032
   },
   {
    "group": "Token",
    "kind": "x",
    "name": "Volume that would match issuance",
    "note": "at the published half of partner fees",
-   "value": 0.9170165143264174
+   "value": 0.9734942861442996
   },
   {
    "group": "Privacy",
@@ -5174,9 +5174,9 @@
  ],
  "model": {
   "breakeven": {
-   "cut": 0.438521665924815,
-   "growth_at_half": 0.9170165143264174,
-   "growth_at_todays_cut": 2.801179989100399
+   "cut": 0.4803632359126032,
+   "growth_at_half": 0.9734942861442996,
+   "growth_at_todays_cut": 2.973700769013983
   },
   "inputs": {
    "days": 30,
@@ -5185,10 +5185,10 @@
    "official_volume": 5103172832.0,
    "partner_fees": 8634242.086458966,
    "partner_volume": 1730156142.6444745,
-   "price": 2.17167382,
+   "price": 2.3052881,
    "rest_volume": 821430273.3555255,
    "revenue": 2094068.0,
-   "supply": 1314524850.5484772,
+   "supply": 1314602452.2303967,
    "top_front": {
     "fees": 7189623.121652238,
     "name": "swapkit",
@@ -5199,11 +5199,11 @@
   "issuance_basis": "setting",
   "scenarios": [
    {
-    "covered": 0.35699241173044033,
+    "covered": 0.3362813133116884,
     "cut": 0.0016803844728185964,
     "growth": 1.0,
-    "issuance": 5865861.377415494,
-    "multiple": 112.04719956401595,
+    "issuance": 6227131.621967574,
+    "multiple": 118.94803076055932,
     "name": "Today",
     "partner_fees": 8634242.086458966,
     "rest_bps": 0.0,
@@ -5211,11 +5211,11 @@
     "revenue_year": 25477827.333333332
    },
    {
-    "covered": 1.0904929021202383,
+    "covered": 1.0272273954074052,
     "cut": 0.5,
     "growth": 1.0,
-    "issuance": 5865861.377415494,
-    "multiple": 36.68066057305669,
+    "issuance": 6227131.621967574,
+    "multiple": 38.939771445771974,
     "name": "NEAR takes its published half of partner fees",
     "partner_fees": 8634242.086458966,
     "rest_bps": 0.0,
@@ -5223,11 +5223,11 @@
     "revenue_year": 77826275.7288629
    },
    {
-    "covered": 0.3709959863208349,
+    "covered": 0.34947246331818177,
     "cut": 0.0016803844728185964,
     "growth": 1.0,
-    "issuance": 5865861.377415494,
-    "multiple": 107.81787802256237,
+    "issuance": 6227131.621967574,
+    "multiple": 114.45823118710635,
     "name": "Swaps outside the partner API pay 1 bp more",
     "partner_fees": 8634242.086458966,
     "rest_bps": 1,
@@ -5235,11 +5235,11 @@
     "revenue_year": 26477234.16591589
    },
    {
-    "covered": 0.4270102846824132,
+    "covered": 0.40223706334415515,
     "cut": 0.0016803844728185964,
     "growth": 1.0,
-    "issuance": 5865861.377415494,
-    "multiple": 93.6745587515528,
+    "issuance": 6227131.621967574,
+    "multiple": 99.4438445513806,
     "name": "Swaps outside the partner API pay 5 bps more",
     "partner_fees": 8634242.086458966,
     "rest_bps": 5,
@@ -5247,11 +5247,11 @@
     "revenue_year": 30474861.49624611
    },
    {
-    "covered": 3.2714787063607145,
+    "covered": 3.0816821862222152,
     "cut": 0.5,
     "growth": 3,
-    "issuance": 5865861.377415494,
-    "multiple": 12.226886857685566,
+    "issuance": 6227131.621967574,
+    "multiple": 12.979923815257326,
     "name": "Published half, and volume triples",
     "partner_fees": 25902726.2593769,
     "rest_bps": 0.0,
@@ -5259,11 +5259,11 @@
     "revenue_year": 233478827.18658867
    },
    {
-    "covered": 0.17849620586522016,
+    "covered": 0.1681406566558442,
     "cut": 0.0016803844728185964,
     "growth": 0.5,
-    "issuance": 5865861.377415494,
-    "multiple": 224.0943991280319,
+    "issuance": 6227131.621967574,
+    "multiple": 237.89606152111864,
     "name": "Nothing changes but volume halves",
     "partner_fees": 4317121.043229483,
     "rest_bps": 0.0,
@@ -5271,11 +5271,11 @@
     "revenue_year": 12738913.666666666
    },
    {
-    "covered": 0.5578006433288131,
+    "covered": 0.5254395520495132,
     "cut": 0.0016803844728185964,
     "growth": 1.0,
-    "issuance": 3754151.281545916,
-    "multiple": 112.04719956401595,
+    "issuance": 3985364.238059247,
+    "multiple": 118.94803076055932,
     "name": "Issuance at the 1.6% cap already voted in",
     "partner_fees": 8634242.086458966,
     "rest_bps": 0.0,
@@ -5283,11 +5283,11 @@
     "revenue_year": 25477827.333333332
    },
    {
-    "covered": 1.7038951595628724,
+    "covered": 1.6050428053240706,
     "cut": 0.5,
     "growth": 1.0,
-    "issuance": 3754151.281545916,
-    "multiple": 36.68066057305669,
+    "issuance": 3985364.238059247,
+    "multiple": 38.939771445771974,
     "name": "Published half, at the 1.6% cap",
     "partner_fees": 8634242.086458966,
     "rest_bps": 0.0,
@@ -5295,11 +5295,11 @@
     "revenue_year": 77826275.7288629
    },
    {
-    "covered": 0.35699241173044033,
+    "covered": 0.3362813133116884,
     "cut": 0.0016803844728185964,
     "growth": 1.0,
-    "issuance": 5865861.377415494,
-    "multiple": 112.04719956401595,
+    "issuance": 6227131.621967574,
+    "multiple": 118.94803076055932,
     "name": "The largest integrator (SwapKit) leaves",
     "partner_fees": 1444618.964806728,
     "rest_bps": 0.0,
@@ -5308,11 +5308,11 @@
    }
   ],
   "today": {
-   "covered": 0.35699241173044033,
+   "covered": 0.3362813133116884,
    "cut": 0.0016803844728185964,
    "growth": 1.0,
-   "issuance": 5865861.377415494,
-   "multiple": 112.04719956401595,
+   "issuance": 6227131.621967574,
+   "multiple": 118.94803076055932,
    "partner_fees": 8634242.086458966,
    "rest_bps": 0.0,
    "revenue": 2094068.0,
@@ -5508,7 +5508,7 @@
    }
   ]
  },
- "price": 2.17167382,
+ "price": 2.3052881,
  "recipients": [
   {
    "name": "ledgerswapkit.near",
@@ -5689,7 +5689,7 @@
    "bad": "below",
    "limit": 0.1,
    "name": "Revenue covers under 10% of new NEAR issued",
-   "now": 0.35699241173044033,
+   "now": 0.3362813133116884,
    "tripped": false,
    "unit": "share"
   },
