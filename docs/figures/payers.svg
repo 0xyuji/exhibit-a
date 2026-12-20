@@ -5,25 +5,25 @@
 <text x="540.0" y="26.0" fill="#c8a46a" font-size="9.5" font-weight="500" text-anchor="start">SHARE OF FEES</text>
 <line x1="300.0" x2="300.0" y1="50.0" y2="258.0" stroke="#4a4844"/>
 <line x1="540.0" x2="540.0" y1="50.0" y2="258.0" stroke="#4a4844"/>
-<line x1="300.0" y1="255.5" x2="540.0" y2="254.7" stroke="#ece7de" stroke-width="1.3" stroke-linecap="round"/>
-<circle cx="300.0" cy="255.5" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="254.7" r="3.4" fill="#ece7de"/>
+<line x1="300.0" y1="255.5" x2="540.0" y2="254.5" stroke="#ece7de" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="300.0" cy="255.5" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="254.5" r="3.4" fill="#ece7de"/>
 <text x="288.0" y="259.0" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="end">Other UTXO coin  1%</text>
-<text x="552.0" y="258.2" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="start">1%  at 67 bps</text>
-<line x1="300.0" y1="163.7" x2="540.0" y2="239.4" stroke="#c8a46a" stroke-width="2.4" stroke-linecap="round"/>
-<circle cx="300.0" cy="163.7" r="3.4" fill="#c8a46a"/><circle cx="540.0" cy="239.4" r="3.4" fill="#c8a46a"/>
-<text x="288.0" y="167.2" fill="#c8a46a" font-size="10.5" font-weight="400" text-anchor="end">Stablecoin pair  32%</text>
-<text x="552.0" y="242.9" fill="#c8a46a" font-size="10.5" font-weight="400" text-anchor="start">6%  at 10 bps</text>
-<line x1="300.0" y1="235.1" x2="540.0" y2="231.1" stroke="#ece7de" stroke-width="1.3" stroke-linecap="round"/>
-<circle cx="300.0" cy="235.1" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="231.1" r="3.4" fill="#ece7de"/>
-<text x="288.0" y="238.6" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="end">Zcash  8%</text>
-<text x="552.0" y="234.6" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="start">9%  at 58 bps</text>
-<line x1="300.0" y1="204.9" x2="540.0" y2="196.1" stroke="#8f8b84" stroke-width="1.3" stroke-linecap="round"/>
-<circle cx="300.0" cy="204.9" r="3.4" fill="#8f8b84"/><circle cx="540.0" cy="196.1" r="3.4" fill="#8f8b84"/>
-<text x="288.0" y="208.4" fill="#8f8b84" font-size="10.5" font-weight="400" text-anchor="end">Everything else  18%</text>
-<text x="552.0" y="199.6" fill="#8f8b84" font-size="10.5" font-weight="400" text-anchor="start">21%  at 58 bps</text>
-<line x1="300.0" y1="135.0" x2="540.0" y2="72.8" stroke="#ece7de" stroke-width="2.4" stroke-linecap="round"/>
-<circle cx="300.0" cy="135.0" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="72.8" r="3.4" fill="#ece7de"/>
-<text x="288.0" y="138.5" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="end">Bitcoin  42%</text>
+<text x="552.0" y="258.0" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="start">1%  at 68 bps</text>
+<line x1="300.0" y1="164.8" x2="540.0" y2="239.8" stroke="#c8a46a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="300.0" cy="164.8" r="3.4" fill="#c8a46a"/><circle cx="540.0" cy="239.8" r="3.4" fill="#c8a46a"/>
+<text x="288.0" y="168.3" fill="#c8a46a" font-size="10.5" font-weight="400" text-anchor="end">Stablecoin pair  32%</text>
+<text x="552.0" y="243.3" fill="#c8a46a" font-size="10.5" font-weight="400" text-anchor="start">6%  at 10 bps</text>
+<line x1="300.0" y1="234.0" x2="540.0" y2="230.5" stroke="#ece7de" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="300.0" cy="234.0" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="230.5" r="3.4" fill="#ece7de"/>
+<text x="288.0" y="237.5" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="end">Zcash  8%</text>
+<text x="552.0" y="234.0" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="start">9%  at 57 bps</text>
+<line x1="300.0" y1="205.6" x2="540.0" y2="196.8" stroke="#8f8b84" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="300.0" cy="205.6" r="3.4" fill="#8f8b84"/><circle cx="540.0" cy="196.8" r="3.4" fill="#8f8b84"/>
+<text x="288.0" y="209.1" fill="#8f8b84" font-size="10.5" font-weight="400" text-anchor="end">Everything else  18%</text>
+<text x="552.0" y="200.3" fill="#8f8b84" font-size="10.5" font-weight="400" text-anchor="start">21%  at 58 bps</text>
+<line x1="300.0" y1="134.4" x2="540.0" y2="72.8" stroke="#ece7de" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="300.0" cy="134.4" r="3.4" fill="#ece7de"/><circle cx="540.0" cy="72.8" r="3.4" fill="#ece7de"/>
+<text x="288.0" y="137.9" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="end">Bitcoin  42%</text>
 <text x="552.0" y="76.3" fill="#ece7de" font-size="10.5" font-weight="400" text-anchor="start">63%  at 75 bps</text>
 <text x="24.0" y="282.0" fill="#9a968e" font-size="10" font-weight="400" text-anchor="start">A rising line is a customer who pays more than their share of the volume.</text>
 </svg>
