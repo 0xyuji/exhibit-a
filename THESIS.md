@@ -6,13 +6,13 @@
 
 [0xyuji.github.io/exhibit-a](https://0xyuji.github.io/exhibit-a/)
 
-Version 1 · as of 23 December 2026 · data from 22 November 2026 to 21 December 2026
+Version 1 · as of 24 December 2026 · data from 23 November 2026 to 22 December 2026
 
 *Every number, table and figure below is written by `python3 build.py` from the sources in Section 2. The few we read by hand (five figures from two public dashboards) are in `data/notes.json`. A daily job rebuilds them, so figures can differ a little from the demo video, which was recorded on 14 November 2026. Also as a [PDF](https://0xyuji.github.io/exhibit-a/exhibit-a-thesis.pdf) and as live charts on the [dashboard](https://0xyuji.github.io/exhibit-a/).*
 
 ## Abstract
 
-NEAR Intents settles swaps that begin inside other companies' wallets. We counted every partner swap of a 30-day window (791,014 attempted, 764,018 completed, worth $1.59B) from NEAR's own API, checked the totals against the official series, and read wallet balances, token supply and contract state straight from the chain. (1) The venue has customers who pay: partners charged users $7.9M, 50 bps on average, and holders of coins with no exchange on their own chain supply 73% of those fees. (2) In about a week 99% of the volume went private, and daily volume didn't flinch. (3) NEAR keeps very little of it: a NEAR wallet is named on 0% of partner fees, and official revenue of $2.1M covers 35.8% of the dollar value of new NEAR issuance. (4) And the share NEAR keeps is already rising: 10% of gross fees in November 2025, 19% in November 2026. So the business is real, and what the token gets out of it is, for now, a rounding error on a fee somebody else collects. The thing to watch isn't volume. It's the cut. We argue the bear case as hard as the bull case, list 9 things that would change our mind (2 are tripped today), and publish the code so you can re-run all of it.
+NEAR Intents settles swaps that begin inside other companies' wallets. We counted every partner swap of a 30-day window (787,398 attempted, 759,298 completed, worth $1.59B) from NEAR's own API, checked the totals against the official series, and read wallet balances, token supply and contract state straight from the chain. (1) The venue has customers who pay: partners charged users $7.9M, 49 bps on average, and holders of coins with no exchange on their own chain supply 73% of those fees. (2) In about a week 99% of the volume went private, and daily volume didn't flinch. (3) NEAR keeps very little of it: a NEAR wallet is named on 0% of partner fees, and official revenue of $2.1M covers 34.7% of the dollar value of new NEAR issuance. (4) And the share NEAR keeps is already rising: 10% of gross fees in November 2025, 19% in November 2026. So the business is real, and what the token gets out of it is, for now, a rounding error on a fee somebody else collects. The thing to watch isn't volume. It's the cut. We argue the bear case as hard as the bull case, list 9 things that would change our mind (2 are tripped today), and publish the code so you can re-run all of it.
 
 ## 1. Introduction
 
@@ -27,7 +27,7 @@ For years you had to pick. A big exchange was simple and kept your trades off th
 
 How did it get here? NEAR started in AI, became a chain, went back to AI, and somewhere along the way built the thing that actually works: a venue that settles swaps which begin inside other people's wallets. It has customers who pay. It has money sitting inside it. It has an operator who sees the flow. What it doesn't have is an order book... and since early November it doesn't have much you can see on-chain either.
 
-**Our claim: this is the business NEAR's long-term value rests on, and it's worth owning for years on one condition. NEAR has to start keeping more of what the business earns.** Partners charge users 50 bps on average. A NEAR wallet is named on 0% of that. The distribution is there. The pricing power is there. The capture isn't. Yet.
+**Our claim: this is the business NEAR's long-term value rests on, and it's worth owning for years on one condition. NEAR has to start keeping more of what the business earns.** Partners charge users 49 bps on average. A NEAR wallet is named on 0% of that. The distribution is there. The pricing power is there. The capture isn't. Yet.
 
 
 ![Figure 1](docs/figures/mechanism.svg)
@@ -98,7 +98,7 @@ which is 1 when one front-end has everything and *n* when *n* of them split it e
 We don't ask you to trust our counting. The build compares its own numbers with outside ones and prints the result every time it runs.
 
 - **The official fee figure is what partners charge.** On the sampled days of 2025 the fees counted from single swaps come to 100.0% of the official fee figure for the same days.
-- **The revenue wallets grew by about what the official revenue says.** The three wallets hold 765,999 NEAR more than 30 days earlier, about $1,666,245 at today's price, against $2,107,327 of official revenue. The gap includes price moves and anything the wallets paid out.
+- **The revenue wallets grew by about what the official revenue says.** The three wallets hold 757,937 NEAR more than 30 days earlier, about $1,719,374 at today's price, against $2,126,742 of official revenue. The gap includes price moves and anything the wallets paid out.
 - **Two ways of reading the revenue wallets agree.** Over 30 days our archive-node balances show 405,284 NEAR arriving; SQL over the chain's transfer tables (a third party's saved Dune query) shows 405,283. The largest gap on any one day is under 1 NEAR.
 
 ### 2.5 Reproducing this paper
@@ -114,23 +114,23 @@ The pipeline uses only Python's standard library. SQL for the Dune side is in `q
 
 ### 3.1 Nobody opens a NEAR app
 
-791,014 partner swaps attempted in 30 days, 764,018 of them completed, worth $1.59B. Up to 149 different wallets and apps sending flow on a single day. The biggest, SwapKit, carries 42% of it, and its fee accounts are named for Ledger, Trust, Tangem and Trezor [12]. You may have heard of them. (It used to be nearly the whole thing: 98% of the volume on 25 June 2025. The crowd around it is new.) Zcash's own wallet routes its swaps here too [13].
+787,398 partner swaps attempted in 30 days, 759,298 of them completed, worth $1.59B. Up to 149 different wallets and apps sending flow on a single day. The biggest, SwapKit, carries 42% of it, and its fee accounts are named for Ledger, Trust, Tangem and Trezor [12]. You may have heard of them. (It used to be nearly the whole thing: 98% of the volume on 25 June 2025. The crowd around it is new.) Zcash's own wallet routes its swaps here too [13].
 
-None of these users "use NEAR" in any way they'd recognise. That's the point. It's also the first warning: the customer belongs to the front-end (Figure 4). By volume the flow behaves as if it came from 4.1 equal front-ends (Equation 3). By fees, 1.4.
+None of these users "use NEAR" in any way they'd recognise. That's the point. It's also the first warning: the customer belongs to the front-end (Figure 4). By volume the flow behaves as if it came from 4.2 equal front-ends (Equation 3). By fees, 1.4.
 
 ![Figure 4](docs/figures/fronts.svg)
 
-**Figure 4.** Partner fees by front-end, 30 days. One integrator produces 84% of them.
+**Figure 4.** Partner fees by front-end, 30 days. One integrator produces 83% of them.
 
 ### 3.2 Who's paying?
 
 Here's the part we didn't expect. The best customers aren't DeFi natives shuffling stablecoins. They're holders of coins that can't run a swap on their own chain.
 
 - **Bitcoin:** 42% of partner volume, 62% of partner fees, 74 bps.
-- **Zcash:** 59 bps.
-- **Stablecoin pairs:** 31% of the volume... and 9 bps.
+- **Zcash:** 60 bps.
+- **Stablecoin pairs:** 32% of the volume... and 9 bps.
 
-Bitcoin, Zcash, Litecoin, Dogecoin and Bitcoin Cash together are 51% of the volume and 73% of the fees (Figure 5). If you hold a coin with no exchange at home, you pay up to leave. NEAR is the door. (XRP does have an exchange of its own and still pays 101 bps here. Make of that what you will.)
+Bitcoin, Zcash, Litecoin, Dogecoin and Bitcoin Cash together are 51% of the volume and 73% of the fees (Figure 5). If you hold a coin with no exchange at home, you pay up to leave. NEAR is the door. (XRP does have an exchange of its own and still pays 102 bps here. Make of that what you will.)
 
 ![Figure 5](docs/figures/payers.svg)
 
@@ -140,9 +140,9 @@ Bitcoin, Zcash, Litecoin, Dogecoin and Bitcoin Cash together are 51% of the volu
 
 On 5 June 2025 partners charged $43. Not a typo. In this window it's $263K a day (Figure 6). Front-ends active in a day went from 5 to 149.
 
-And the mix keeps rotating underneath. Bitcoin was 97% of partner volume on 25 June 2025. Zcash was 53% on 15 October 2025. Stablecoin pairs are 31% now. Three different stories in 18 months, and the fees showed up for all of them. The venue doesn't need to pick the winner.
+And the mix keeps rotating underneath. Bitcoin was 97% of partner volume on 25 June 2025. Zcash was 53% on 15 October 2025. Stablecoin pairs are 32% now. Three different stories in 18 months, and the fees showed up for all of them. The venue doesn't need to pick the winner.
 
-One caveat before anyone gets carried away: against a year ago, partner fees a day are only 1.6x ($163,869 then, $262,606 now). Most of the climb happened in 2025.
+One caveat before anyone gets carried away: against a year ago, partner fees a day are only 1.6x ($163,869 then, $262,533 now). Most of the climb happened in 2025.
 
 ![Figure 6](docs/figures/growth.svg)
 
@@ -176,7 +176,7 @@ So what's the rest? Counted on the same basis, partner swaps are 66% of official
 
 Everything above leans on NEAR's own API. So we went to the chain, with no key and no dashboard, and read 89 days of it from an archive node.
 
-- **The wallets.** The three revenue wallets hold 765,999 NEAR more than 30 days ago, read from their balances.
+- **The wallets.** The three revenue wallets hold 757,937 NEAR more than 30 days ago, read from their balances.
 - **A meter nobody publishes.** The intents contract stores 15.2 GB of state on chain. It grew 28 MB a day before the switch and 46 MB a day after. Going private did not make the public footprint smaller.
 - **The money never left.** The contract's 6 largest holdings averaged $135.2M before the switch and $142.0M after, at today's prices. Volume went private; the float stayed where anyone can count it.
 - **And it checks out.** A third party's SQL over the chain's transfer tables gives the same wallet inflows as our archive reads, to within 1 NEAR a day (Section 2.4).
@@ -188,7 +188,7 @@ Everything above leans on NEAR's own API. So we went to the chain, with no key a
 
 ### 3.7 The neighbours
 
-If a wallet wants to swap native Bitcoin, these are the places it can send the order. Over the same 30 days DefiLlama shows THORChain $4.70B, Maya $76.1M, Chainflip $89K. NEAR Intents is listed at $4.80B, which is $2.40B once you count each swap once. That makes it number 2 of 4.
+If a wallet wants to swap native Bitcoin, these are the places it can send the order. Over the same 30 days DefiLlama shows THORChain $4.65B, Maya $73.3M, Chainflip $3.2M. NEAR Intents is listed at $4.83B, which is $2.41B once you count each swap once. That makes it number 2 of 4.
 
 Two honest footnotes. We halved NEAR's number and left the others as reported, because we only audited NEAR's. And SwapKit, the biggest sender of flow here, routes to THORChain, Chainflip and Maya as well. The flow is earned every day, not owned.
 
@@ -219,7 +219,7 @@ Three things follow. The move to confidential settlement was a default being swi
 
 ## 4. So where's the money?
 
-Some of it is sitting inside. The intents contract held about $168.1M when we built this (167 of 167 listed tokens could be read).
+Some of it is sitting inside. The intents contract held about $172.5M when we built this (167 of 167 listed tokens could be read).
 
 Some of it lands in wallets anyone can read (Section 3.6).
 
@@ -234,7 +234,7 @@ Put the two halves side by side (Figure 10).
 
 | | Share of volume | Fees charged | Rate | What NEAR gets |
 |---|---|---|---|---|
-| Partner API (wallets, aggregators) | 66% | $7.9M | 50 bps | named on $1,519 |
+| Partner API (wallets, aggregators) | 66% | $7.9M | 49 bps | named on $1,519 |
 | Everything else (mostly stablecoins) | 34% | $3.2M | 39 bps | booked to its own front-end, per its dashboard |
 
 Official revenue for the window is $2.1M. The famous half does the volume and the pricing. The quiet half does most of the earning.
@@ -254,9 +254,9 @@ Here's the thing, though: it's already moving. Month by month, on the official s
 
 ## 5. What's it worth to the token?
 
-The bull case fits in one line: **the upside is a setting, not a new market.** Take the published half and revenue goes from $2.1M to $6.0M per 30 days, from 35.8% to 102.8% of the dollar value of new issuance. No new customers required. (The other lever, charging 5 bps more on the stablecoin half, only gets you to 42.8%.)
+The bull case fits in one line: **the upside is a setting, not a new market.** Take the published half and revenue goes from $2.1M to $6.1M per 30 days, from 34.7% to 98.9% of the dollar value of new issuance. No new customers required. (The other lever, charging 5 bps more on the stablecoin half, only gets you to 41.4%.)
 
-There's a second lever, and this one is already pulled. On 2 November 2026 NEAR's governance voted to lower the issuance cap from 2.5% to 1.6%, phased in over two years [11]. At 1.6% today's revenue covers 56.0% instead of 35.8%; with the published half as well, 160.7%.
+There's a second lever, and this one is already pulled. On 2 November 2026 NEAR's governance voted to lower the issuance cap from 2.5% to 1.6%, phased in over two years [11]. At 1.6% today's revenue covers 54.2% instead of 34.7%; with the published half as well, 154.5%.
 
 The model is a few lines. Revenue in a window, as a function of NEAR's cut *c* of partner fees, an extra fee of *b* basis points on swap value outside the partner API, and volume growth *g*:
 
@@ -272,7 +272,7 @@ $$C = \frac{R}{I} \qquad (6)$$
 
 $$c^{*} = \frac{I - (R_0 - c_0 F)}{F} \qquad (7)$$
 
-Today *c*\* is 48%. And the multiple, with *S* the supply and *T* the days in the window:
+Today *c*\* is 51%. And the multiple, with *S* the supply and *T* the days in the window:
 
 $$M = \frac{S \cdot P}{R \cdot 365 / T} \qquad (8)$$
 
@@ -280,34 +280,34 @@ $$M = \frac{S \cdot P}{R \cdot 365 / T} \qquad (8)$$
 
 | Case | Revenue per 30 days | Per year | Share of new issuance | All NEAR / a year of it |
 |---|---|---|---|---|
-| Today | $2.1M | $25.6M | 35.8% | 112x |
-| NEAR takes its published half of partner fees | $6.0M | $73.5M | 102.8% | 39x |
-| Swaps outside the partner API pay 1 bp more | $2.2M | $26.6M | 37.2% | 107x |
-| Swaps outside the partner API pay 5 bps more | $2.5M | $30.6M | 42.8% | 94x |
-| Published half, and volume triples | $18.1M | $220.6M | 308.5% | 13x |
-| Nothing changes but volume halves | $1.1M | $12.8M | 17.9% | 223x |
-| Issuance at the 1.6% cap already voted in | $2.1M | $25.6M | 56.0% | 112x |
-| Published half, at the 1.6% cap | $6.0M | $73.5M | 160.7% | 39x |
-| The largest integrator (SwapKit) leaves | $2.1M | $25.6M | 35.8% | 112x |
+| Today | $2.1M | $25.9M | 34.7% | 115x |
+| NEAR takes its published half of partner fees | $6.1M | $73.8M | 98.9% | 40x |
+| Swaps outside the partner API pay 1 bp more | $2.2M | $26.9M | 36.0% | 111x |
+| Swaps outside the partner API pay 5 bps more | $2.5M | $30.9M | 41.4% | 97x |
+| Published half, and volume triples | $18.2M | $221.3M | 296.7% | 13x |
+| Nothing changes but volume halves | $1.1M | $12.9M | 17.3% | 231x |
+| Issuance at the 1.6% cap already voted in | $2.1M | $25.9M | 54.2% | 115x |
+| Published half, at the 1.6% cap | $6.1M | $73.8M | 154.5% | 40x |
+| The largest integrator (SwapKit) leaves | $2.1M | $25.9M | 34.7% | 115x |
 
 ![Figure 12](docs/figures/model.svg)
 
 **Figure 12.** The scenarios of Table 4, as the share of new issuance that revenue would cover. At today's volume nothing gets to 100% on its own.
 
-The model assumes every dollar of revenue could buy NEAR and a NEAR price of $2.18. Issuance is the protocol's maximum setting. At today's price every NEAR in existence is worth 112 times a year of this revenue; at the published half, 39 times. Nobody is buying NEAR for today's fee line.
+The model assumes every dollar of revenue could buy NEAR and a NEAR price of $2.27. Issuance is the protocol's maximum setting. At today's price every NEAR in existence is worth 115 times a year of this revenue; at the published half, 40 times. Nobody is buying NEAR for today's fee line.
 
 ## 6. The bear case
 
 Evidence against. We'd be doing the thing we make fun of if we stopped at the bull case. Here's how we could be wrong, roughly in the order it worries us.
 
-1. **The maths doesn't close yet.** To match issuance at today's volume NEAR would need 48% of partner fees. At the published half it needs 1.0x the volume; at today's cut, 2.8x.
-2. **It's one integrator.** SwapKit produces 84% of partner fees, which is 59% of every fee NEAR Intents reports. NEAR is named on none of them. If that relationship sours, every chart here looks different. (Run the model with them gone: partner fees fall to $1.3M, and NEAR's revenue in the records doesn't move, because it was never named on those fees. Either NEAR is paid some other way, or it is giving away its biggest channel.)
+1. **The maths doesn't close yet.** To match issuance at today's volume NEAR would need 51% of partner fees. At the published half it needs 1.0x the volume; at today's cut, 2.9x.
+2. **It's one integrator.** SwapKit produces 83% of partner fees, which is 59% of every fee NEAR Intents reports. NEAR is named on none of them. If that relationship sours, every chart here looks different. (Run the model with them gone: partner fees fall to $1.3M, and NEAR's revenue in the records doesn't move, because it was never named on those fees. Either NEAR is paid some other way, or it is giving away its biggest channel.)
 3. **The cut may be thin for a reason.** $1,519 of $7.9M. The partners own the customer, and whoever owns the customer sets the terms.
 4. **Half the volume is thin.** Counted the same way, partner swaps are 66% of official volume and 71% of official fees. The other 34% brings the remaining 29%.
 5. **Whales.** The largest 1% of swaps carry 50% of partner volume.
-6. **The switch broke things.** On 21 December 2026, 17% of swaps were refunded or failed. Over the whole window 3.4% didn't complete. Strip out the worst days and it's 3.4%... but users don't get to strip out the worst days. (Table 2 has the detail: almost all of it was one error, and completed swaps never dipped.)
+6. **The switch broke things.** On 21 December 2026, 17% of swaps were refunded or failed. Over the whole window 3.6% didn't complete. Strip out the worst days and it's 3.6%... but users don't get to strip out the worst days. (Table 2 has the detail: almost all of it was one error, and completed swaps never dipped.)
 7. **"Private" has an asterisk.** Every swap we counted was read from NEAR's own Explorer API [1], after the switch. Users trust the operator the way they'd trust an exchange, and an exchange without identity checks carries regulatory risk that no chart here can measure.
-8. **It's small next to issuance.** $2.1M of revenue in 30 days against roughly $5.9M of new NEAR. Halve the volume and cover falls to 17.9%.
+8. **It's small next to issuance.** $2.1M of revenue in 30 days against roughly $6.1M of new NEAR. Halve the volume and cover falls to 17.3%.
 9. **The official series moved the goalposts.** DefiLlama's volume [2] counts confidential volume only from 1 September 2026, which flatters growth across that date. Worth knowing before you draw a trendline.
 
 ## 7. What would change our mind
@@ -318,14 +318,14 @@ Every line gets re-tested on each build. 2 of 9 are tripped right now.
 
 | Tripwire | Now | State |
 |---|---|---|
-| Partner swaps fall below 40% of official volume, counted the same way | 66.1% | not tripped |
-| One front-end carries more than 60% of partner volume | 42.4% | not tripped |
+| Partner swaps fall below 40% of official volume, counted the same way | 65.9% | not tripped |
+| One front-end carries more than 60% of partner volume | 42.2% | not tripped |
 | One front-end produces more than 85% of partner fees | 83.5% | not tripped |
 | NEAR is still named on under 10% of partner fees | 0.0% | **tripped** |
-| More than 5% of swaps fail or refund on ordinary days | 3.4% | not tripped |
-| Revenue covers under 10% of new NEAR issued | 35.8% | not tripped |
+| More than 5% of swaps fail or refund on ordinary days | 3.6% | not tripped |
+| Revenue covers under 10% of new NEAR issued | 34.7% | not tripped |
 | Daily volume after the switch is under 70% of before | 113.1% | not tripped |
-| Partner fees a day fall below their level a year ago | 160.3% | not tripped |
+| Partner fees a day fall below their level a year ago | 160.2% | not tripped |
 | NEAR keeps under 20% of gross fees in the latest full month | 19.4% | **tripped** |
 
 ## 8. The Hyperliquid rhyme, and the trade
@@ -343,7 +343,7 @@ So what's the trade? Long the venue, with eyes open about the token. The busines
 - Who sends the other 34% of official volume. We know what it's made of and roughly what it pays (Section 3.5); NEAR's dashboard points at its own front-end.
 - Whether NEAR Intents gives the best price. Aggregators routing to it suggests so, but we ran no price comparison, so we aren't claiming "the best liquidity".
 - Exactly how the fees on the stablecoin half split between NEAR's wallets. We get the total by subtraction and the attribution from NEAR's dashboard, not from single swaps.
-- What the closing of the old Bridge API on 11 November 2026 does. NEAR's changelog tells integrators to use the 1Click API instead [9]. If some of that flow came through the old door, the partner share should rise over the next weeks. Through 21 December 2026 it hadn't.
+- What the closing of the old Bridge API on 11 November 2026 does. NEAR's changelog tells integrators to use the 1Click API instead [9]. If some of that flow came through the old door, the partner share should rise over the next weeks. Through 22 December 2026 it hadn't.
 - How NEAR's dataset decides that a dollar of volume is "confidential".
 - How much of NEAR's partner revenue arrives outside the swap records. NEAR's own dashboard implies somewhat more than the 0% named in them.
 - The path between history points. Before the window we counted three days a month.
@@ -357,14 +357,14 @@ So what's the trade? Long the venue, with eyes open about the token. The busines
 
 | Group | Figure | Now | Basis |
 |---|---|---|---|
-| Scale | Swap value settled | $2.40B | 30 days; official volume halved, because it counts both sides |
+| Scale | Swap value settled | $2.41B | 30 days; official volume halved, because it counts both sides |
 | Scale | Of which partner swaps | $1.59B | 66% of the total |
-| Scale | Partner swaps completed | 764,018 | 25,467 a day |
+| Scale | Partner swaps completed | 759,298 | 25,310 a day |
 | Scale | Wallets and apps sending swaps | 149 | most on a single day |
-| Scale | Swaps under $100 | 62% | share of completed swaps |
-| Scale | Swaps of $100K or more | 29% | share of partner volume, from 2,053 swaps |
+| Scale | Swaps under $100 | 61% | share of completed swaps |
+| Scale | Swaps of $100K or more | 28% | share of partner volume, from 2,053 swaps |
 | Scale | Held by the contract, six largest tokens | $150.0M | at today's prices |
-| Take | Fees partners charge | $7.9M | 50 bps of partner volume |
+| Take | Fees partners charge | $7.9M | 49 bps of partner volume |
 | Take | All-in cost to the user | 68 bps | dollars in minus dollars out |
 | Take | Named to a NEAR wallet | $1,519 | 0.0% of partner fees |
 | Take | Fees on swaps outside the partner API | $3.2M | 39 bps; official fees less partner fees |
@@ -374,19 +374,19 @@ So what's the trade? Long the venue, with eyes open about the token. The busines
 | Customers | Coins with no exchange at home | 73% | share of fees, from 51% of volume |
 | Customers | Bitcoin swaps pay | 74 bps | stablecoin pairs pay 9 |
 | Concentration | Largest front-end, share of volume | 42% | swapkit |
-| Concentration | Largest front-end, share of fees | 84% | swapkit |
-| Concentration | Front-ends that matter | 4.1x | effective number: 1 / sum of squared volume shares |
+| Concentration | Largest front-end, share of fees | 83% | swapkit |
+| Concentration | Front-ends that matter | 4.2x | effective number: 1 / sum of squared volume shares |
 | Concentration | Largest 1% of swaps | 50% | share of partner volume |
-| Token | NEAR in the revenue wallets | 5,219,345 NEAR | 0.40% of supply |
-| Token | Revenue against new issuance | 36% | dollars; the model's base case |
-| Token | All NEAR at today's price, over a year of this revenue | 111.6x | supply x $2.18, against $25.6M a year |
-| Token | Cut that would match issuance | 48% | NEAR's share of partner fees, at today's volume |
+| Token | NEAR in the revenue wallets | 5,237,659 NEAR | 0.40% of supply |
+| Token | Revenue against new issuance | 35% | dollars; the model's base case |
+| Token | All NEAR at today's price, over a year of this revenue | 115.3x | supply x $2.27, against $25.9M a year |
+| Token | Cut that would match issuance | 51% | NEAR's share of partner fees, at today's volume |
 | Token | Volume that would match issuance | 1.0x | at the published half of partner fees |
 | Privacy | Confidential share of volume | 99% | on 2026-11-12; 43% in the second half of October |
-| Reliability | Swaps that fail or refund | 3.4% | ordinary days; 17% on 2026-12-21 |
-| Growth | Partner fees a day, against a year ago | 1.6x | $163,869 then, $262,606 now |
-| Growth | Official fees, against the same days a year ago | 2.2x | $5.1M then, $11.1M now; every day counted, not sampled |
-| Growth | Official revenue, against six months ago | 2.8x | $0.76M then, $2.11M now |
+| Reliability | Swaps that fail or refund | 3.6% | ordinary days; 17% on 2026-12-21 |
+| Growth | Partner fees a day, against a year ago | 1.6x | $163,869 then, $262,533 now |
+| Growth | Official fees, against the same days a year ago | 2.3x | $4.8M then, $11.1M now; every day counted, not sampled |
+| Growth | Official revenue, against six months ago | 3.0x | $0.70M then, $2.13M now |
 
 ## References
 
