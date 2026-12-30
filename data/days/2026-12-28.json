@@ -1,0 +1,1297 @@
+{
+ "asset": {
+  "$WIF": {
+   "fees": 0.22993260680385752,
+   "swaps": 1,
+   "volume": 30.657680907181
+  },
+  "?": {
+   "fees": 18.139133087484378,
+   "swaps": 7,
+   "volume": 3058.318424400206
+  },
+  "AAVE": {
+   "fees": 0.6492490960412843,
+   "swaps": 4,
+   "volume": 976.71176468253
+  },
+  "ADA": {
+   "fees": 65.7427730359155,
+   "swaps": 47,
+   "volume": 7964.5303872313325
+  },
+  "ADI": {
+   "fees": 0.6036366909015001,
+   "swaps": 4,
+   "volume": 99.32493608819999
+  },
+  "ALEO": {
+   "fees": 1.3767651730483201,
+   "swaps": 3,
+   "volume": 452.33637641932796
+  },
+  "APT": {
+   "fees": 0.057227088690894996,
+   "swaps": 13,
+   "volume": 46.082969276899995
+  },
+  "ARB": {
+   "fees": 49.44913703912694,
+   "swaps": 71,
+   "volume": 6942.828739038715
+  },
+  "ASTER": {
+   "fees": 6.011943576958294,
+   "swaps": 8,
+   "volume": 850.2507185003451
+  },
+  "AURORA": {
+   "fees": 0.17231933198304,
+   "swaps": 77,
+   "volume": 3086.0257719268875
+  },
+  "AVAX": {
+   "fees": 475.2014690809815,
+   "swaps": 198,
+   "volume": 49182.3259028893
+  },
+  "BCH": {
+   "fees": 181.3206969148857,
+   "swaps": 131,
+   "volume": 18981.727622583436
+  },
+  "BERA": {
+   "fees": 0.075888101099172,
+   "swaps": 5,
+   "volume": 23.500815599172
+  },
+  "BNB": {
+   "fees": 1087.6636136902628,
+   "swaps": 1890,
+   "volume": 306007.03085253725
+  },
+  "BTC": {
+   "fees": 70477.81578694479,
+   "swaps": 3682,
+   "volume": 12871491.76242796
+  },
+  "CASHCAT": {
+   "fees": 1.41269482,
+   "swaps": 5,
+   "volume": 135.4102489972
+  },
+  "CFI": {
+   "fees": 0.0483132432650148,
+   "swaps": 5,
+   "volume": 502.783979283078
+  },
+  "COCA": {
+   "fees": 3.310849666672599,
+   "swaps": 33,
+   "volume": 3312.372091164825
+  },
+  "DAI": {
+   "fees": 1097.3752381744378,
+   "swaps": 85,
+   "volume": 167965.29662463334
+  },
+  "DASH": {
+   "fees": 69.19981452950387,
+   "swaps": 45,
+   "volume": 13155.526307516297
+  },
+  "DOGE": {
+   "fees": 1615.6707473295876,
+   "swaps": 347,
+   "volume": 172184.014070732
+  },
+  "ETH": {
+   "fees": 12961.750903447302,
+   "swaps": 4762,
+   "volume": 6803191.14428507
+  },
+  "EURe": {
+   "fees": 3.245025763884415,
+   "swaps": 24,
+   "volume": 20640.763249114938
+  },
+  "FOGO": {
+   "fees": 0.000982717164,
+   "swaps": 3,
+   "volume": 162.063406816647
+  },
+  "GRAM": {
+   "fees": 0.1846578888,
+   "swaps": 2,
+   "volume": 34.7543976
+  },
+  "HAPI": {
+   "fees": 0.0,
+   "swaps": 1,
+   "volume": 3.427378673051
+  },
+  "INX": {
+   "fees": 0.012262611864,
+   "swaps": 1,
+   "volume": 24.525223728
+  },
+  "ITLX": {
+   "fees": 0.000197979408,
+   "swaps": 1,
+   "volume": 0.02249766
+  },
+  "JAMBO": {
+   "fees": 0.029945486938508,
+   "swaps": 2,
+   "volume": 15.116555005029
+  },
+  "KAITO": {
+   "fees": 0.163690031271006,
+   "swaps": 1,
+   "volume": 327.380062542012
+  },
+  "KNC": {
+   "fees": 0.023043018400000004,
+   "swaps": 3,
+   "volume": 48.713308245081
+  },
+  "LINK": {
+   "fees": 0.10928969495276951,
+   "swaps": 25,
+   "volume": 2378.4308689480663
+  },
+  "LTC": {
+   "fees": 5142.486245412513,
+   "swaps": 2297,
+   "volume": 971972.205482029
+  },
+  "MON": {
+   "fees": 5.263806145890944,
+   "swaps": 40,
+   "volume": 1067.6318343464231
+  },
+  "NEAR": {
+   "fees": 15.985950812699715,
+   "swaps": 17,
+   "volume": 3657.252657990773
+  },
+  "NOEAR": {
+   "fees": 0.017501754983424798,
+   "swaps": 4,
+   "volume": 1.9888357935709997
+  },
+  "NPRO": {
+   "fees": 6.9598362363908,
+   "swaps": 26,
+   "volume": 953.4148399029822
+  },
+  "NearKat": {
+   "fees": 0.0003564033264,
+   "swaps": 2,
+   "volume": 0.04050121582
+  },
+  "OKB": {
+   "fees": 14.081454374159081,
+   "swaps": 176,
+   "volume": 14626.88294078841
+  },
+  "OP": {
+   "fees": 3.2295442612689023,
+   "swaps": 10,
+   "volume": 282.40130378666
+  },
+  "PENGU": {
+   "fees": 2.8303246653919385,
+   "swaps": 8,
+   "volume": 198.539893630855
+  },
+  "PEPE": {
+   "fees": 63.169887305610295,
+   "swaps": 50,
+   "volume": 6493.2979525803285
+  },
+  "POL": {
+   "fees": 168.2888849681783,
+   "swaps": 454,
+   "volume": 22505.289161066332
+  },
+  "PONS": {
+   "fees": 12.6825342632,
+   "swaps": 6,
+   "volume": 1036.0927602
+  },
+  "PRL": {
+   "fees": 2.8224600977896257,
+   "swaps": 117,
+   "volume": 49430.98292350533
+  },
+  "QTC": {
+   "fees": 2.2435230004799998,
+   "swaps": 99,
+   "volume": 21253.61627101355
+  },
+  "RHEA": {
+   "fees": 20.076443251339043,
+   "swaps": 11,
+   "volume": 3444.1367713588443
+  },
+  "SHIB": {
+   "fees": 41.901792254293525,
+   "swaps": 45,
+   "volume": 4151.534340250998
+  },
+  "SHITZU": {
+   "fees": 0.0,
+   "swaps": 1,
+   "volume": 2.905128091223
+  },
+  "SOL": {
+   "fees": 12436.474294181578,
+   "swaps": 5036,
+   "volume": 9236947.509011555
+  },
+  "SPX": {
+   "fees": 13.923186471076736,
+   "swaps": 10,
+   "volume": 1045.279509847238
+  },
+  "STRK": {
+   "fees": 61.03709897774986,
+   "swaps": 41,
+   "volume": 5727.756339190748
+  },
+  "SUI": {
+   "fees": 249.69128067232242,
+   "swaps": 172,
+   "volume": 30027.945455674097
+  },
+  "SWEAT": {
+   "fees": 0.0,
+   "swaps": 5,
+   "volume": 14.713206005456
+  },
+  "TITN": {
+   "fees": 0.0,
+   "swaps": 1,
+   "volume": 22.09905279153
+  },
+  "TRUMP": {
+   "fees": 7.390747042802078,
+   "swaps": 11,
+   "volume": 604.295326845543
+  },
+  "TRX": {
+   "fees": 4952.180340535887,
+   "swaps": 5516,
+   "volume": 742747.1465890821
+  },
+  "TURBO": {
+   "fees": 4.894801887767971,
+   "swaps": 27,
+   "volume": 865.1769728547297
+  },
+  "UNI": {
+   "fees": 1.5041904610543304,
+   "swaps": 16,
+   "volume": 2081.943414724546
+  },
+  "USAD": {
+   "fees": 0.0,
+   "swaps": 2,
+   "volume": 1.63956212
+  },
+  "USDC": {
+   "fees": 24240.724926641626,
+   "swaps": 7384,
+   "volume": 7722231.658272957
+  },
+  "USDCX": {
+   "fees": 0.0,
+   "swaps": 2,
+   "volume": 19.97605303196
+  },
+  "USDCx": {
+   "fees": 0.00499833,
+   "swaps": 7,
+   "volume": 50895.9689523272
+  },
+  "USDG": {
+   "fees": 37.56390044073492,
+   "swaps": 78,
+   "volume": 12563.502654676322
+  },
+  "USDT": {
+   "fees": 91856.15292476863,
+   "swaps": 15112,
+   "volume": 25592143.319888756
+  },
+  "USDT0": {
+   "fees": 126.5745424502692,
+   "swaps": 420,
+   "volume": 187843.72727890144
+  },
+  "VVV": {
+   "fees": 68.79505653262773,
+   "swaps": 50,
+   "volume": 7081.844295069566
+  },
+  "WBTC": {
+   "fees": 714.6369276381686,
+   "swaps": 27,
+   "volume": 79761.35553333031
+  },
+  "WETH": {
+   "fees": 0.0159053843704995,
+   "swaps": 4,
+   "volume": 32.041205872489
+  },
+  "XAUT": {
+   "fees": 105.92330121703968,
+   "swaps": 18,
+   "volume": 7839.536474770976
+  },
+  "XLM": {
+   "fees": 148.53828838782636,
+   "swaps": 137,
+   "volume": 21717.27250743267
+  },
+  "XPL": {
+   "fees": 0.0,
+   "swaps": 1,
+   "volume": 0.253184982
+  },
+  "XRP": {
+   "fees": 11299.465712908339,
+   "swaps": 1231,
+   "volume": 1169247.3926178624
+  },
+  "ZEC": {
+   "fees": 22566.629735508293,
+   "swaps": 994,
+   "volume": 3480244.891969391
+  },
+  "cbBTC": {
+   "fees": 50.79559404281182,
+   "swaps": 37,
+   "volume": 39943.69045402929
+  },
+  "mpDAO": {
+   "fees": 0.0,
+   "swaps": 1,
+   "volume": 0.014121229678
+  },
+  "strkBTC": {
+   "fees": 0.0,
+   "swaps": 2,
+   "volume": 2713.81711384
+  },
+  "wBTC": {
+   "fees": 0.006374016,
+   "swaps": 4,
+   "volume": 12.550534998906
+  },
+  "wNEAR": {
+   "fees": 278.3423815262339,
+   "swaps": 1211,
+   "volume": 94224.87714529065
+  },
+  "wstETH": {
+   "fees": 0.0349725299875,
+   "swaps": 2,
+   "volume": 80.342206883553
+  },
+  "xDAI": {
+   "fees": 0.37621669423228277,
+   "swaps": 13,
+   "volume": 636.2471655430331
+  }
+ },
+ "fees": 133777.07728737424,
+ "fees_to_near": 0.0,
+ "front_ends": {
+  "(none)": {
+   "fees": 8760.86553128605,
+   "fees_to_near": 0.0,
+   "swaps": 5512,
+   "volume": 11150303.45955334
+  },
+  "1cs": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 760,
+   "volume": 22913.174185408676
+  },
+  "align": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 12,
+   "volume": 121264.44548447897
+  },
+  "allbridgecore": {
+   "fees": 45.24288153900624,
+   "fees_to_near": 0.0,
+   "swaps": 34,
+   "volume": 90485.76307801249
+  },
+  "allbridgenext": {
+   "fees": 45.2631275648,
+   "fees_to_near": 0.0,
+   "swaps": 18,
+   "volume": 90526.25512959999
+  },
+  "aml-bot": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 9,
+   "volume": 328458.83788400004
+  },
+  "asgardex": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 1005.891266
+  },
+  "assetexchange": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 30.976786
+  },
+  "aurora-0ijwz5ovov-pda": {
+   "fees": 37.8870284427021,
+   "fees_to_near": 0.0,
+   "swaps": 19,
+   "volume": 3157.2523702251756
+  },
+  "aurora-1dl5v3ayjz": {
+   "fees": 0.8575049339999999,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 129.92498999999998
+  },
+  "aurora-3jkam8022s-pda": {
+   "fees": 0.00019993860000000002,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 0.999693
+  },
+  "aurora-6gzhsrrg60": {
+   "fees": 0.017581852065,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 17.581852065
+  },
+  "aurora-7jdzkm49lj-pda": {
+   "fees": 0.0001999382,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 0.999691
+  },
+  "aurora-86aciju738": {
+   "fees": 0.012505866818094999,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 12.505866818095
+  },
+  "aurora-cvie46flah": {
+   "fees": 0.006311616470872,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 3.155808235436
+  },
+  "aurora-e1cdzcw52u": {
+   "fees": 0.013995394,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 69.97697
+  },
+  "aurora-fees-cmrub3ehj01g20cjz6ruuom6i": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 108.05067433764
+  },
+  "aurora-fees-collection": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 17,
+   "volume": 3.4813734242200005
+  },
+  "aurora-hfmj8cn56c": {
+   "fees": 206.22335041828293,
+   "fees_to_near": 0.0,
+   "swaps": 242,
+   "volume": 103111.67520914153
+  },
+  "aurora-hfmj8cn56c-pda": {
+   "fees": 95.07399459655716,
+   "fees_to_near": 0.0,
+   "swaps": 135,
+   "volume": 47536.99729827863
+  },
+  "aurora-hxn2yqmwva": {
+   "fees": 0.254907956018727,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 84.969318672909
+  },
+  "aurora-lzm1elw6o4-pda": {
+   "fees": 0.007008729599999999,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 7.0087296
+  },
+  "aurora-ozckmc9arx": {
+   "fees": 0.001399531,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 6.997655
+  },
+  "aurora-scrchoruz1-pda": {
+   "fees": 0.618625505,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 12.3725101
+  },
+  "aurora-vyppl6kbmm-pda": {
+   "fees": 0.40764291012000003,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 135.88097004000002
+  },
+  "aurora-widget-cmn8k0jmj02t80cjlktrgh614": {
+   "fees": 0.27544153,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 688.603825
+  },
+  "aurora-widget-cmpzffi5j00c60bjo87zaqlvh": {
+   "fees": 3.310849666672599,
+   "fees_to_near": 0.0,
+   "swaps": 15,
+   "volume": 3310.8496666725987
+  },
+  "aurora-widget-cmrakvhfr00sd0ci61bhajpgn": {
+   "fees": 7.616235195424469,
+   "fees_to_near": 0.0,
+   "swaps": 39,
+   "volume": 521.659944892087
+  },
+  "aurora-widget-cmrub3ehj01g20cjz6ruuom6i": {
+   "fees": 1.7897128334288679,
+   "fees_to_near": 0.0,
+   "swaps": 10,
+   "volume": 271.769371891528
+  },
+  "aurora-widget-cmrub3ehj01g20cjz6ruuom6i-pda": {
+   "fees": 68.94209611215534,
+   "fees_to_near": 0.0,
+   "swaps": 93,
+   "volume": 27836.165689869413
+  },
+  "aurora-widget-cms4bc3xq02990dlcb6wmuzid": {
+   "fees": 5.146857365042459,
+   "fees_to_near": 0.0,
+   "swaps": 16,
+   "volume": 514.6857365042459
+  },
+  "aurora-widget-widget-studio-user-ic": {
+   "fees": 0.022854275226708,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 11.427137613353999
+  },
+  "autostore": {
+   "fees": 0.0762925189852059,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 58.686553065543
+  },
+  "avasettle": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 499.031158414512
+  },
+  "avnu": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 39.98406
+  },
+  "basedbot": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 33,
+   "volume": 4375.0876321497335
+  },
+  "brainblox": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 5.932
+  },
+  "brswap": {
+   "fees": 17.799947143153712,
+   "fees_to_near": 0.0,
+   "swaps": 17,
+   "volume": 7119.978857261484
+  },
+  "bungee": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 132.03416496873598
+  },
+  "cashmere": {
+   "fees": 0.060337675817129996,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 209.66127930856499
+  },
+  "cbridge": {
+   "fees": 0.0081381132,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 27.127044
+  },
+  "cow": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 118,
+   "volume": 417468.10875360866
+  },
+  "cryptizer": {
+   "fees": 0.015122998849921498,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 10.081999233281
+  },
+  "death-mountain": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 1.000261260319
+  },
+  "dolix": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 43.49773
+  },
+  "dzap": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 9,
+   "volume": 2919.857718347645
+  },
+  "ebioro": {
+   "fees": 0.5495594500000001,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 109.91189
+  },
+  "enot": {
+   "fees": 124.920873740558,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 54313.423365459996
+  },
+  "finchb": {
+   "fees": 0.3821294634,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 76.42589268
+  },
+  "gate": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 233.890004091
+  },
+  "gemwallet": {
+   "fees": 27.00579710002203,
+   "fees_to_near": 0.0,
+   "swaps": 108,
+   "volume": 5585.067540516403
+  },
+  "gloss": {
+   "fees": 24.982125,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 4996.425
+  },
+  "gum": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 74,
+   "volume": 35193.1352187175
+  },
+  "hashi": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 8,
+   "volume": 1227.5682934954002
+  },
+  "infinex.near": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 19.338540325852
+  },
+  "instaswap": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 25,
+   "volume": 15453.223597534128
+  },
+  "intents.tg": {
+   "fees": 7.189117019427442,
+   "fees_to_near": 0.0,
+   "swaps": 147,
+   "volume": 9715.53710642723
+  },
+  "intentsfi": {
+   "fees": 3.4198366524456993,
+   "fees_to_near": 0.0,
+   "swaps": 18,
+   "volume": 1547.7723713028502
+  },
+  "jd-information-technology-co-ltd": {
+   "fees": 33.408,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 16704.0
+  },
+  "keepkey": {
+   "fees": 73.335191258538,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 48890.127505692
+  },
+  "keyhold": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 10.036204585341
+  },
+  "klyro": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 1.6278769
+  },
+  "kyberswap": {
+   "fees": 0.11161737300513089,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 86.781880157793
+  },
+  "l2pass": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 13,
+   "volume": 9599.76468416501
+  },
+  "layerzero-vt": {
+   "fees": 4.705912266482415,
+   "fees_to_near": 0.0,
+   "swaps": 97,
+   "volume": 4705.912266482416
+  },
+  "leodex": {
+   "fees": 97.91685219749999,
+   "fees_to_near": 0.0,
+   "swaps": 17,
+   "volume": 76333.6862925
+  },
+  "lifi": {
+   "fees": 4433.873968639911,
+   "fees_to_near": 0.0,
+   "swaps": 1641,
+   "volume": 9345435.388578046
+  },
+  "limex": {
+   "fees": 129.06983934726853,
+   "fees_to_near": 0.0,
+   "swaps": 15,
+   "volume": 58984.213417673716
+  },
+  "lobstr": {
+   "fees": 11.211887896363455,
+   "fees_to_near": 0.0,
+   "swaps": 29,
+   "volume": 2242.377579272691
+  },
+  "meru": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 493.86168
+  },
+  "meteor": {
+   "fees": 31.506549307565276,
+   "fees_to_near": 0.0,
+   "swaps": 62,
+   "volume": 15753.274653782637
+  },
+  "minisend": {
+   "fees": 0.08555302101208981,
+   "fees_to_near": 0.0,
+   "swaps": 5,
+   "volume": 65.810016163146
+  },
+  "minisend-send": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 150.956814
+  },
+  "mucho": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 11,
+   "volume": 273.54293737499995
+  },
+  "near-mobile": {
+   "fees": 179.92766685497097,
+   "fees_to_near": 0.0,
+   "swaps": 131,
+   "volume": 144445.74990800023
+  },
+  "nearminal": {
+   "fees": 0.18373103371752,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 91.86551685876
+  },
+  "new.intents-referral.near": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 3000.71772
+  },
+  "nexwallet": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 20778.50396899431
+  },
+  "nocthost": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 75.076461152312
+  },
+  "noir_swap": {
+   "fees": 0.14766061766198002,
+   "fees_to_near": 0.0,
+   "swaps": 31,
+   "volume": 84.95370989951802
+  },
+  "novaswap": {
+   "fees": 33.86546274109225,
+   "fees_to_near": 0.0,
+   "swaps": 18,
+   "volume": 22558.629750589767
+  },
+  "ohswap": {
+   "fees": 3.867548454022428,
+   "fees_to_near": 0.0,
+   "swaps": 16,
+   "volume": 2311.310326611214
+  },
+  "oneswap": {
+   "fees": 10.365074784890462,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 3369.6947848904597
+  },
+  "paycrest": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 5,
+   "volume": 58.308351146177
+  },
+  "pearlchain": {
+   "fees": 0.930780907409316,
+   "fees_to_near": 0.0,
+   "swaps": 7,
+   "volume": 310.260302469772
+  },
+  "picnic": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 8,
+   "volume": 1088.3990471969091
+  },
+  "ping-checkout": {
+   "fees": 3.2199913940033817,
+   "fees_to_near": 0.0,
+   "swaps": 83,
+   "volume": 1135.2771868744649
+  },
+  "playblind": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 7,
+   "volume": 520.127149191099
+  },
+  "protocol-fees": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 38,
+   "volume": 0.23128210407400002
+  },
+  "rango": {
+   "fees": 6792.758789256796,
+   "fees_to_near": 0.0,
+   "swaps": 5891,
+   "volume": 4218196.495898473
+  },
+  "rebal": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 24,
+   "volume": 331695.0504102182
+  },
+  "ref.hevn.tg": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 8,
+   "volume": 6618.609451778968
+  },
+  "rhea": {
+   "fees": 4.449096323304232,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 4449.096323304232
+  },
+  "rhea_bridge": {
+   "fees": 2.2252584210929247,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 22252.58421092925
+  },
+  "rhea_crosschain_lending": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 23005.667790669962
+  },
+  "rhea_crosschain_swap": {
+   "fees": 4.415273586130094,
+   "fees_to_near": 0.0,
+   "swaps": 23,
+   "volume": 10576.880231734758
+  },
+  "rhea_perps": {
+   "fees": 4.998419960512482,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 9996.839921024964
+  },
+  "ripstation": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 52.199531833042
+  },
+  "rubic": {
+   "fees": 1.0496863499999998,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 104.96863499999999
+  },
+  "select-bridge": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 28,
+   "volume": 249966.76435907505
+  },
+  "shapeshift": {
+   "fees": 0.35470110363442797,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 59.116850605738
+  },
+  "skins-payments": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 28,
+   "volume": 10568.650073771154
+  },
+  "solcard": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 23,
+   "volume": 3145.8545421226
+  },
+  "sparkling": {
+   "fees": 0.1363648088,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 30.992002
+  },
+  "sparq-wallet": {
+   "fees": 0.004830713967767001,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 9.661427935534
+  },
+  "spendfigo.com": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 3638.8914099999997
+  },
+  "stableflow": {
+   "fees": 42.958226370832,
+   "fees_to_near": 0.0,
+   "swaps": 9,
+   "volume": 445571.50570832
+  },
+  "swapkit": {
+   "fees": 101874.13840718352,
+   "fees_to_near": 0.0,
+   "swaps": 12324,
+   "volume": 9939386.59422176
+  },
+  "sweat-app": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 58,
+   "volume": 21.203677404727003
+  },
+  "swiftswaps": {
+   "fees": 1.83559741987,
+   "fees_to_near": 0.0,
+   "swaps": 4,
+   "volume": 1835.59741987
+  },
+  "telemania-capital-limited": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 11,
+   "volume": 114771.75195999998
+  },
+  "templar": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 3143.990705
+  },
+  "thecrypt": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 1506.6370782322201
+  },
+  "thorwallet": {
+   "fees": 343.96287399870334,
+   "fees_to_near": 0.0,
+   "swaps": 35,
+   "volume": 168040.04718283535
+  },
+  "tradestrike": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 638.2607360875
+  },
+  "trezu": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 139.986998425344
+  },
+  "uniport": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 9.00715284
+  },
+  "unity_wallet": {
+   "fees": 0.9811042010673501,
+   "fees_to_near": 0.0,
+   "swaps": 6,
+   "volume": 196.22084021347
+  },
+  "uswap": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 2,
+   "volume": 21.382680491562002
+  },
+  "vilnopay": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 5,
+   "volume": 7488.961182877486
+  },
+  "vizor": {
+   "fees": 195.01217927178695,
+   "fees_to_near": 0.0,
+   "swaps": 40,
+   "volume": 29106.295413699543
+  },
+  "wraith": {
+   "fees": 2.863152,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 1431.576
+  },
+  "zafu": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 52.2145817776
+  },
+  "zapp": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 11.11264
+  },
+  "zchat": {
+   "fees": 0.00514553,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 2.058212
+  },
+  "zealz-labs-inc": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 3,
+   "volume": 2.657836755
+  },
+  "zerion": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 93,
+   "volume": 2126.1784220295094
+  },
+  "zeroex": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 91,
+   "volume": 38735.05788434323
+  },
+  "zodl": {
+   "fees": 9970.927770905746,
+   "fees_to_near": 0.0,
+   "swaps": 452,
+   "volume": 1496786.544667452
+  },
+  "zweivon": {
+   "fees": 0.0,
+   "fees_to_near": 0.0,
+   "swaps": 1,
+   "volume": 13.7643
+  }
+ },
+ "kind": {
+  "Bitcoin": {
+   "fees": 70477.81578694479,
+   "swaps": 3682,
+   "volume": 12871491.76242796
+  },
+  "Everything else": {
+   "fees": 31895.207207086863,
+   "swaps": 14909,
+   "volume": 11759260.892716244
+  },
+  "Other UTXO coin": {
+   "fees": 6425.589814132707,
+   "swaps": 2540,
+   "volume": 1026010.0574681881
+  },
+  "Stablecoin pair": {
+   "fees": 9217.416823019943,
+   "swaps": 7050,
+   "volume": 11473066.45985866
+  },
+  "Zcash": {
+   "fees": 15761.047656189774,
+   "swaps": 840,
+   "volume": 2349063.809706003
+  }
+ },
+ "no_fee_volume": 12533909.648953829,
+ "paid_in": 39478892.98217722,
+ "paid_out": 39251186.418175854,
+ "recipients": {
+  "(others)": 12499.35690475133,
+  "hvlnear.near": 2579.744389944989,
+  "kcs.near": 732.982084164,
+  "ktpblack.near": 825.4357563572129,
+  "latepuma6189.near": 5893.948301285641,
+  "ledgerswapkit.near": 60300.73332048707,
+  "lifi_int.near": 4433.873968639911,
+  "swapkit.near": 6498.839952367462,
+  "tangemswapkit.near": 2123.088026677665,
+  "thorswap.near": 1292.0575715525247,
+  "trustswapkit.near": 26626.089240240635,
+  "zodlswaps.near": 9970.927770905746
+ },
+ "refund_reasons": {
+  "INTENT_SUBMIT_FAILED": 4,
+  "PARTIAL_DEPOSIT": 1,
+  "QUOTE_EXPIRED": 1442
+ },
+ "route": {
+  "cross asset": {
+   "fees": 124500.03448385216,
+   "swaps": 20795,
+   "volume": 27288032.475665115
+  },
+  "same asset": {
+   "fees": 59.625980502183,
+   "swaps": 1176,
+   "volume": 717794.0466534621
+  },
+  "stable pair": {
+   "fees": 9217.416823019943,
+   "swaps": 7050,
+   "volume": 11473066.45985866
+  }
+ },
+ "sizes": [
+  [
+   1537,
+   435.6802941035882
+  ],
+  [
+   7300,
+   38503.894634750104
+  ],
+  [
+   9992,
+   394912.4185956475
+  ],
+  [
+   7183,
+   2565420.1916719875
+  ],
+  [
+   2298,
+   8160029.530551874
+  ],
+  [
+   669,
+   21638618.757577628
+  ],
+  [
+   42,
+   6680972.508851125
+  ]
+ ],
+ "status": {
+  "FAILED": 13,
+  "REFUNDED": 1443,
+  "SUCCESS": 29021
+ },
+ "swaps": 30477,
+ "top_1pct_volume": 19298865.616260912,
+ "volume": 39478892.98217722
+}
